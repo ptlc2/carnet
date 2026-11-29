@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 820" width="1200" height="820" role="img" aria-labelledby="ttl desc">
+  <title id="ttl">Un roman entier sans la lettre e</title>
+  <desc id="desc">Trois parties. En haut, l'alphabet français sur une ligne, avec un vide à la place du e, la cinquième lettre. Au milieu, deux panneaux qui s'opposent : La Disparition, 1969, aucun e dans trois cents pages, et Les Revenentes, 1972, une seule voyelle, le e. En bas, la contrainte à la traduction : chaque langue retire sa lettre la plus fréquente, le e en français et en anglais, le a en espagnol, le о en russe, le son i en japonais.</desc>
+
+  <rect width="1200" height="820" fill="#faf7f0"/>
+
+  <text x="600" y="56" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="34" fill="#26221c">Un roman entier sans la lettre e</text>
+  <text x="600" y="92" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="19" font-style="italic" fill="#6f675c">La Disparition, Georges Perec, 1969</text>
+
+  <line x1="60" y1="140" x2="1140" y2="140" stroke="#ddd6c8" stroke-width="2"/>
+
+  <text x="600" y="192" text-anchor="middle" font-family="'DejaVu Sans', sans-serif" font-size="14" fill="#5c767c">L'ALPHABET AMOINDRI</text>
+
+  <g font-family="Georgia, 'Times New Roman', serif" font-size="32" fill="#26221c" text-anchor="middle">
+    <text x="78" y="286">a</text>
+    <text x="119" y="286">b</text>
+    <text x="160" y="286">c</text>
+    <text x="201" y="286">d</text>
+    <text x="283" y="286">f</text>
+    <text x="324" y="286">g</text>
+    <text x="365" y="286">h</text>
+    <text x="406" y="286">i</text>
+    <text x="447" y="286">j</text>
+    <text x="488" y="286">k</text>
+    <text x="529" y="286">l</text>
+    <text x="570" y="286">m</text>
+    <text x="611" y="286">n</text>
+    <text x="652" y="286">o</text>
+    <text x="693" y="286">p</text>
+    <text x="734" y="286">q</text>
+    <text x="775" y="286">r</text>
+    <text x="816" y="286">s</text>
+    <text x="857" y="286">t</text>
+    <text x="898" y="286">u</text>
+    <text x="939" y="286">v</text>
+    <text x="980" y="286">w</text>
+    <text x="1021" y="286">x</text>
+    <text x="1062" y="286">y</text>
+    <text x="1103" y="286">z</text>
+  </g>
+
+  <rect x="222" y="258" width="42" height="40" fill="none" stroke="#9c4a1e" stroke-width="2" stroke-dasharray="5 4"/>
+  <text x="243" y="330" text-anchor="middle" font-family="'DejaVu Sans', sans-serif" font-size="13" fill="#9c4a1e">5e lettre</text>
+
+  <text x="600" y="384" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="20" font-style="italic" fill="#6f675c">« un rond pas tout à fait clos, fini par un trait plutôt droit »</text>
+  <text x="600" y="416" text-anchor="middle" font-family="'DejaVu Sans', sans-serif" font-size="16" fill="#6f675c">le e, la lettre la plus fréquente du français, absent de tout le roman</text>
+
+  <line x1="60" y1="456" x2="1140" y2="456" stroke="#ddd6c8" stroke-width="2"/>
+
+  <text x="330" y="500" text-anchor="middle" font-family="'DejaVu Sans', sans-serif" font-size="14" fill="#5c767c">LA DISPARITION · 1969</text>
+  <circle cx="330" cy="575" r="58" fill="none" stroke="#9c4a1e" stroke-width="2" stroke-dasharray="6 5"/>
+  <line x1="290" y1="615" x2="370" y2="535" stroke="#9c4a1e" stroke-width="2"/>
+  <text x="330" y="670" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="24" fill="#26221c">aucun e</text>
+  <text x="330" y="700" text-anchor="middle" font-family="'DejaVu Sans', sans-serif" font-size="15" fill="#6f675c">300 pages, 78 000 mots</text>
+
+  <line x1="600" y1="486" x2="600" y2="700" stroke="#ddd6c8" stroke-width="2"/>
+
+  <text x="870" y="500" text-anchor="middle" font-family="'DejaVu Sans', sans-serif" font-size="14" fill="#5c767c">LES REVENENTES · 1972</text>
+  <circle cx="870" cy="575" r="58" fill="#efe7d8" stroke="#9c4a1e" stroke-width="2"/>
+  <text x="870" y="592" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="60" fill="#9c4a1e">e</text>
+  <text x="870" y="670" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="24" fill="#26221c">une seule voyelle</text>
+  <text x="870" y="700" text-anchor="middle" font-family="'DejaVu Sans', sans-serif" font-size="15" fill="#6f675c">l'antithèse exacte du roman</text>
+
+  <line x1="60" y1="734" x2="1140" y2="734" stroke="#ddd6c8" stroke-width="2"/>
+
+  <text x="600" y="768" text-anchor="middle" font-family="'DejaVu Sans', sans-serif" font-size="14" fill="#5c767c">TRADUIRE LA CONTRAINTE : CHAQUE LANGUE RETIRE SA LETTRE LA PLUS FRÉQUENTE</text>
+  <text x="600" y="800" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="19" fill="#26221c">français : e · anglais : e · espagnol : a · russe : о · japonais : le son i</text>
+</svg>
