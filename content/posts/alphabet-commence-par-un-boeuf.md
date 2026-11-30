@@ -18,7 +18,7 @@ Certaines formes traversent les siècles sans se perdre. Le [A](https://fr.wikip
 
 Vers le VIIIe siècle avant notre ère, les Grecs empruntent cet alphabet aux [Phéniciens](https://fr.wikipedia.org/wiki/Alphabet_phénicien). Ils en gardent l'ordre et les noms, à peine déformés : *alpha*, *beta*, *gamma*, *delta*. Ils y ajoutent une invention décisive, les voyelles, en détournant des lettres phéniciennes dont leur langue n'avait pas besoin. Et comme ils se mettent à écrire de gauche à droite, alors que le phénicien allait de droite à gauche, plusieurs lettres se retournent en chemin. Notre alphabet est un alphabet sémitique vu dans un miroir.
 
-Le nom même de l'alphabet le trahit. Il vient des deux premières lettres grecques, *alpha* et *beta*, qui viennent elles-mêmes de l'hébreu *aleph* et *beth*. « [Alphabet](https://fr.wikipedia.org/wiki/Alphabet) », littéralement, veut dire « bœuf, maison ».
+Le nom même de l'alphabet le trahit. Il vient des deux premières lettres grecques, *alpha* et *beta*, qui viennent elles-mêmes du phénicien *aleph* et *beth*. « [Alphabet](https://fr.wikipedia.org/wiki/Alphabet) », littéralement, veut dire « bœuf, maison ».
 
 L'ordre avait une autre utilité : il servait aussi de numérotation. Chaque lettre valait un nombre, ce qui interdisait de le bousculer. Quand les Romains eurent besoin d'une lettre pour le son *g*, ils modifièrent le C et l'insérèrent à la septième place, là où se trouvait le Z, précisément pour ne pas casser la suite des valeurs numériques. Une lettre nouvelle ne se range pas où l'on veut : elle se glisse dans une file déjà numérotée.
 
