@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 830" width="1200" height="830" role="img" aria-labelledby="ttl desc">
+  <title id="ttl">Pourquoi l'alphabet commence par un bœuf</title>
+  <desc id="desc">Trois colonnes et quatre lignes. À gauche, quatre dessins : une tête de bœuf, une maison, des vagues, un œil. Au milieu, leur nom sémitique et leur sens : aleph, bœuf ; beth, maison ; mem, eau ; ayin, œil. À droite, la lettre moderne correspondante : A, B, M, O. En bas, une équation : aleph (bœuf) plus beth (maison) donne le mot alphabet.</desc>
+
+  <rect width="1200" height="830" fill="#faf7f0"/>
+
+  <text x="600" y="56" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="34" fill="#26221c">Pourquoi l'alphabet commence par un bœuf</text>
+  <text x="600" y="92" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="19" font-style="italic" fill="#6f675c">Chaque signe était un dessin, lu par son premier son</text>
+
+  <line x1="60" y1="140" x2="1140" y2="140" stroke="#ddd6c8" stroke-width="2"/>
+
+  <g font-family="'DejaVu Sans', sans-serif" font-size="14" fill="#5c767c" text-anchor="middle">
+    <text x="250" y="186">LE DESSIN</text>
+    <text x="600" y="186">LE NOM</text>
+    <text x="950" y="186">LA LETTRE</text>
+  </g>
+
+  <line x1="60" y1="208" x2="1140" y2="208" stroke="#e8e1d3" stroke-width="1.5"/>
+
+  <!-- Row 1 : aleph, bœuf, A -->
+  <g stroke="#9c4a1e" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M 228,300 C 204,288 194,266 204,252"/>
+    <path d="M 272,300 C 296,288 306,266 296,252"/>
+    <path d="M 228,300 L 272,300 L 262,352 Q 250,360 238,352 Z" fill="#efe7d8"/>
+  </g>
+  <text x="600" y="292" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="27" fill="#26221c">aleph</text>
+  <text x="600" y="324" text-anchor="middle" font-family="'DejaVu Sans', sans-serif" font-size="16" fill="#6f675c">le bœuf</text>
+  <text x="950" y="325" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="72" fill="#9c4a1e">A</text>
+
+  <line x1="60" y1="388" x2="1140" y2="388" stroke="#e8e1d3" stroke-width="1.5"/>
+
+  <!-- Row 2 : beth, maison, B -->
+  <g stroke="#9c4a1e" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M 214,352 L 250,322 L 286,352"/>
+    <rect x="224" y="352" width="52" height="52" fill="#efe7d8"/>
+    <rect x="241" y="376" width="18" height="28" fill="#faf7f0"/>
+  </g>
+  <text x="600" y="392" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="27" fill="#26221c">beth</text>
+  <text x="600" y="424" text-anchor="middle" font-family="'DejaVu Sans', sans-serif" font-size="16" fill="#6f675c">la maison</text>
+  <text x="950" y="425" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="72" fill="#9c4a1e">B</text>
+
+  <line x1="60" y1="488" x2="1140" y2="488" stroke="#e8e1d3" stroke-width="1.5"/>
+
+  <!-- Row 3 : mem, eau, M -->
+  <g stroke="#9c4a1e" stroke-width="3" fill="none" stroke-linecap="round">
+    <path d="M 206,552 q 11,-13 22,0 t 22,0 t 22,0 t 22,0"/>
+    <path d="M 206,582 q 11,-13 22,0 t 22,0 t 22,0 t 22,0"/>
+    <path d="M 206,612 q 11,-13 22,0 t 22,0 t 22,0 t 22,0"/>
+  </g>
+  <text x="600" y="492" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="27" fill="#26221c">mem</text>
+  <text x="600" y="524" text-anchor="middle" font-family="'DejaVu Sans', sans-serif" font-size="16" fill="#6f675c">l'eau</text>
+  <text x="950" y="525" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="72" fill="#9c4a1e">M</text>
+
+  <line x1="60" y1="588" x2="1140" y2="588" stroke="#e8e1d3" stroke-width="1.5"/>
+
+  <!-- Row 4 : ayin, œil, O -->
+  <g stroke="#9c4a1e" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M 206,672 Q 250,638 294,672 Q 250,706 206,672 Z" fill="#efe7d8"/>
+    <circle cx="250" cy="672" r="11" fill="#9c4a1e" stroke="none"/>
+  </g>
+  <text x="600" y="592" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="27" fill="#26221c">ayin</text>
+  <text x="600" y="624" text-anchor="middle" font-family="'DejaVu Sans', sans-serif" font-size="16" fill="#6f675c">l'œil</text>
+  <text x="950" y="625" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="72" fill="#9c4a1e">O</text>
+
+  <line x1="60" y1="722" x2="1140" y2="722" stroke="#ddd6c8" stroke-width="2"/>
+
+  <text x="600" y="762" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="24" fill="#26221c">aleph (bœuf) + beth (maison) = alphabet</text>
+  <text x="600" y="800" text-anchor="middle" font-family="'DejaVu Sans', sans-serif" font-size="15" fill="#6f675c">un ordre hérité d'Ougarit, il y a environ trois mille quatre cents ans</text>
+</svg>
