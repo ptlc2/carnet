@@ -1,7 +1,6 @@
 ---
 title: "Le seul drapeau du monde qui n'est pas un rectangle"
 date: 2026-12-01
-draft: true
 tags: ["géographie", "histoire"]
 summary: "Presque tous les drapeaux nationaux sont des rectangles. Un seul refuse la règle, celui du Népal, fait de deux fanions accolés. Sa forme est si particulière que la constitution du pays consacre un article entier à expliquer comment le dessiner."
 ---
