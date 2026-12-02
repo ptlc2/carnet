@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 700" font-family="DejaVu Sans, sans-serif">
+  <rect width="1200" height="700" fill="#faf7f2"/>
+
+  <defs>
+    <marker id="arrow" markerWidth="9" markerHeight="9" refX="6.5" refY="3" orient="auto" markerUnits="strokeWidth">
+      <path d="M0,0 L7,3 L0,6 z" fill="#3d6d8c"/>
+    </marker>
+    <marker id="arrowb" markerWidth="9" markerHeight="9" refX="6.5" refY="3" orient="auto" markerUnits="strokeWidth">
+      <path d="M0,0 L7,3 L0,6 z" fill="#9c4a1e"/>
+    </marker>
+  </defs>
+
+  <!-- ================= LEFT PANEL : the gyre ================= -->
+  <text x="60" y="62" font-size="29" font-weight="bold" fill="#3a3226">Une mer dessinée par ses courants</text>
+
+  <rect x="60" y="92" width="600" height="540" rx="16" fill="#dfeaf2" stroke="#a9c2d4" stroke-width="2"/>
+
+  <!-- Sargasso zone -->
+  <ellipse cx="360" cy="360" rx="185" ry="135" fill="#cdb48f" opacity="0.55"/>
+  <text x="360" y="352" font-size="23" font-weight="bold" fill="#5a4a2e" text-anchor="middle">Mer des</text>
+  <text x="360" y="380" font-size="23" font-weight="bold" fill="#5a4a2e" text-anchor="middle">Sargasses</text>
+  <g stroke="#8a7444" stroke-width="2.5" fill="none" opacity="0.8">
+    <path d="M300,420 q10,-10 20,0 t20,0"/>
+    <path d="M400,430 q10,-10 20,0 t20,0"/>
+    <path d="M330,300 q10,-10 20,0 t20,0"/>
+  </g>
+
+  <!-- Currents, clockwise -->
+  <path d="M140,520 C112,430 112,270 142,175" fill="none" stroke="#3d6d8c" stroke-width="6" marker-end="url(#arrow)"/>
+  <path d="M175,150 C300,118 440,118 558,150" fill="none" stroke="#3d6d8c" stroke-width="6" marker-end="url(#arrow)"/>
+  <path d="M600,180 C628,270 628,430 598,520" fill="none" stroke="#3d6d8c" stroke-width="6" marker-end="url(#arrow)"/>
+  <path d="M560,545 C440,575 300,575 178,545" fill="none" stroke="#3d6d8c" stroke-width="6" marker-end="url(#arrow)"/>
+
+  <!-- current labels -->
+  <text transform="translate(120,348) rotate(-90)" font-size="18" fill="#2f5670" text-anchor="middle">Gulf Stream</text>
+  <text x="368" y="132" font-size="18" fill="#2f5670" text-anchor="middle">Dérive nord-atlantique</text>
+  <text transform="translate(632,348) rotate(90)" font-size="18" fill="#2f5670" text-anchor="middle">Canaries</text>
+  <text x="368" y="590" font-size="18" fill="#2f5670" text-anchor="middle">Courant nord-équatorial</text>
+
+  <!-- Bermuda -->
+  <circle cx="258" cy="470" r="7" fill="#7a4a2a"/>
+  <text x="272" y="476" font-size="17" fill="#5a4a2e">Bermudes</text>
+
+  <!-- ================= RIGHT PANEL : the eel ================= -->
+  <text x="720" y="62" font-size="29" font-weight="bold" fill="#3a3226">Le voyage de l'anguille</text>
+
+  <!-- Europe -->
+  <rect x="720" y="250" width="160" height="104" rx="12" fill="#e7efe9" stroke="#9bb8a5" stroke-width="2"/>
+  <text x="800" y="296" font-size="20" fill="#3a523f" text-anchor="middle">Rivières</text>
+  <text x="800" y="322" font-size="20" fill="#3a523f" text-anchor="middle">d'Europe</text>
+
+  <!-- Sargasso -->
+  <ellipse cx="1075" cy="302" rx="92" ry="76" fill="#cdb48f" stroke="#a98f5f" stroke-width="2"/>
+  <text x="1075" y="296" font-size="20" font-weight="bold" fill="#5a4a2e" text-anchor="middle">Mer des</text>
+  <text x="1075" y="322" font-size="20" font-weight="bold" fill="#5a4a2e" text-anchor="middle">Sargasses</text>
+
+  <!-- adult migration west -->
+  <path d="M885,262 C950,214 1000,220 1035,244" fill="none" stroke="#9c4a1e" stroke-width="6" marker-end="url(#arrowb)"/>
+  <text x="955" y="196" font-size="17" fill="#8a3f18" text-anchor="middle">anguille argentée</text>
+  <text x="955" y="218" font-size="17" fill="#8a3f18" text-anchor="middle">environ 5 000 km vers l'ouest</text>
+
+  <!-- larvae return east -->
+  <path d="M1035,360 C1000,384 950,390 885,342" fill="none" stroke="#9c4a1e" stroke-width="6" marker-end="url(#arrowb)"/>
+  <text x="955" y="416" font-size="17" fill="#8a3f18" text-anchor="middle">larves</text>
+  <text x="955" y="438" font-size="17" fill="#8a3f18" text-anchor="middle">trois cents jours vers l'est</text>
+</svg>
