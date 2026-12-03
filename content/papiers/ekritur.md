@@ -7,7 +7,7 @@ draft: true
 type: papiers
 paper_type: "Préprint"
 paper_version: "version 1"
-authors: ["Kévin Frick", "Antoine"]
+authors: ["Kévin", "Antoine"]
 keywords: ["orthographe du français", "graphie phonémique", "réforme orthographique", "Alfonic", "biunivocité"]
 tags: ["langue", "écriture"]
 abstract: "Ékritur est une proposition de graphie phonémique du français : une correspondance quasi biunivoque entre phonèmes et graphèmes, l'absence de lettres muettes, des digrammes remplacés par des symboles univoques (h, ny, y, k, ù) et la nasalité notée par un tilde (ã, õ, ĩ). Ce préprint formalise les principes de la note d'origine, dresse l'inventaire complet des correspondances, fixe les règles restées implicites — notamment la distinction é/è — et évalue le système sur trois plans : régularité, homophonie, coût d'apprentissage. Il le situe dans la lignée des graphies phonologiques du français, dont l'Alfonic d'André Martinet est l'antécédent le plus proche, et discute honnêtement ses limites."
@@ -341,9 +341,8 @@ l'esprit des autres neutralisations du système (o/ɔ, a/ɑ), avec cette différ
 qu'elle fusionne un phonème avec une séquence de deux phonèmes — c'est la quatrième
 exception déclarée (§3.3). Et
 les mots ne se confondent pas : ce qui les distingue, c'est la voyelle qui suit (`pany`
-vs `panyé`). Le point soulevé en relecture (« pagne → pany, panier → panyé : où est le
-problème ? ») est donc résolu : **il n'y a pas de problème, à condition d'énoncer la
-fusion** /ɲ/ ~ /nj/ sous le graphème `ny`.
+vs `panyé`). La fusion est donc inoffensive en pratique, à condition d'être énoncée :
+**/ɲ/ et /nj/ s'écrivent tous deux `ny`**.
 
 ---
 
