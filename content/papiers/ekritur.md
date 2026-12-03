@@ -83,18 +83,21 @@ de l'Alfonic) montre que la parenté est réelle mais partielle.
 | --- | --- | --- |
 | /ʃ/ (ch) | `h` | `h` |
 | /ɲ/ (gn) | `ny` | `ny` |
-| nasalité | tilde (ã, ë, ö…) | tilde (ã, õ, ĩ, ũ) |
+| nasalité | tréma (ä, ë, ö), puis tilde (ã, ẽ, õ) | tilde (ã, õ, ĩ, ũ) |
 | /ø, œ/ (eu) | `x`, puis `œ` | `œ` |
 | /k/ | `c` | `k` |
 | /u/ (ou) | `w` | `ù` |
 | /j/ | `i` (souvent), `y` (consonne) | `y` |
 | /ɛ̃/ | `ë` (tréma sur e) | `ĩ` |
-| /ə/ (schwa) | non noté / apostrophe | `e` |
+| /ə/ (schwa) | `x` (comme /ø, œ/), puis non noté / apostrophe | `e` |
 | /y/ (u) | `u` | `u` |
 
-**Convergences :** `h` pour /ʃ/, `ny` pour /ɲ/, le recours au tilde pour les nasales,
-`œ` pour /ø, œ/. **Divergences :** /k/ (`c` vs `k`), /u/ (`w` vs `ù`), /ɛ̃/ (`ë` vs
-`ĩ`), /j/ (`i`/`y` vs `y`), et le traitement du schwa. Ékritur est donc un **parent
+**Convergences :** `h` pour /ʃ/, `ny` pour /ɲ/ (dans la version de base ; l'évolution
+au tilde y substitue `ñ`), `œ` pour /ø, œ/ (évolution), et l'idée de surmonter la
+voyelle nasale d'un signe — tréma d'abord (ä, ë, ö), tilde ensuite. **Divergences :**
+/k/ (`c` vs `k`), /u/ (`w` vs `ù`), /ɛ̃/ (`ë` vs
+`ĩ`), /j/ (`i`/`y` vs `y`), et le traitement du schwa — fusionné à /ø, œ/ sous `x`
+dans l'Alfonic original, non noté ou apostrophé ensuite. Ékritur est donc un **parent
 proche, non un clone** : il partage la famille phonologique et plusieurs conventions,
 mais fait des choix de lettres distincts. La principale différence de doctrine est
 qu'Ékritur vise une **bijection stricte**, là où l'Alfonic, outil de transition vers
@@ -121,16 +124,18 @@ principe fondateur, dont découlent les autres.
 - **P6 — Distinction é/è minimale.** La différence entre /e/ et /ɛ/ n'est notée que
   lorsqu'elle est pertinente (voir §5.3).
 - **P7 — Emprunts.** Les emprunts entrés dans le français courant sont transcrits
-  (*wikènd*, *imèl*, *parkĩg*) ; les noms propres et les mots vraiment étrangers
-  gardent leur graphie d'origine (*Google*, *mindset*).
+  (*wikènd*, *imèl*, *parkĩng* — la note écrivait *parkĩg*, corrigé d'après /ŋ/ →
+  `ng`, §5.1) ; les noms propres et les mots vraiment étrangers gardent leur graphie
+  d'origine (*Google*, *mindset*).
 
 ### 3.3. Portée : une bijection « par défaut »
 
-P1 est énoncé comme absolu, mais le système comporte trois **exceptions déclarées** :
+P1 est énoncé comme absolu, mais le système comporte quatre **exceptions déclarées** :
 
 1. la double notation de la nasale /œ̃/ (`ĩ` ou `ũ`) ;
 2. la lecture contextuelle du `u` (`/y/` seul, `/ɥ/` devant une voyelle, §5.4) ;
-3. le traitement conventionnel du tilde sur les nasales (§5.2).
+3. le traitement conventionnel du tilde sur les nasales (§5.2) ;
+4. la fusion de /ɲ/ et de la séquence /nj/ sous le graphème `ny` (§5.5).
 
 Il faut donc parler d'une bijection **par défaut**, avec exceptions explicites. Cette
 mise au point n'affaiblit pas le système : elle le rend **falsifiable**. Un système qui
@@ -145,12 +150,18 @@ incohérent.
 
 Un système phonémique doit choisir une **variété de référence**. On retient ici le
 **français standard** (celui des dictionnaires), en signalant les variantes
-québécoises, qui conservent des oppositions neutralisées ailleurs (cf. §4.2 et §8.3).
+régionales (québécoises notamment), qui conservent des oppositions neutralisées
+ailleurs (cf. §4.2 et §8.3).
 
 ### 4.2. Inventaire
 
-Les sons sont notés en **API**. L'inventaire est « réduit » : plusieurs allophones
-sont fusionnés (a/ɑ, o/ɔ, ø/œ).
+Les sons sont notés en **API** — dont /ʁ/, le *r* du français standard, noté `r` en
+Ékritur. L'inventaire est « réduit » : plusieurs oppositions phonologiques marginales
+du français standard sont neutralisées (a/ɑ, o/ɔ, ø/œ — cf. *patte/pâte*,
+*paume/pomme*, *jeune/jeûne* : contrastes perdus ou quasi perdus en France pour a/ɑ,
+confinés pour l'essentiel à la syllabe finale fermée pour o/ɔ et ø/œ par la loi de
+position ; cf. Tranel, 1987). Ces neutralisations sont des choix de graphie : la
+phonologie du français standard y maintient des oppositions, fussent-elles marginales.
 
 **Voyelles orales**
 
@@ -196,7 +207,7 @@ sont fusionnés (a/ɑ, o/ɔ, ø/œ).
 | /z/ | s (intervocalique), z | `z` |
 | /ʃ/ | ch | `h` |
 | /ʒ/ | j, g (doux) | `j` |
-| /m, n, l, r/ | m, n, l, r | `m, n, l, r` |
+| /m, n, l, ʁ/ | m, n, l, r | `m, n, l, r` |
 | /ɲ/ | gn | `ny` |
 | /ŋ/ | ng (emprunts) | `ng` |
 
@@ -232,8 +243,8 @@ La colonne *Statut* distingue : **(S)** — explicitement dans la note d'origine
 | /y/ | `u` | `tu` ← tu | S·ex |
 | /a, i, o/ | `a, i, o` | `sa`, `vi`, `om` | S·ex |
 | /ə/ | `e` | `je` ← je | S·ex |
-| /p, b, t, d, f, v, m, n, l, r/ | inchangés | `partù`, `arivé` | S·ex |
-| /ɥ/ | `u` (devant voyelle) | `muè` ← muet | S·ex |
+| /p, b, t, d, f, v, m, n, l, ʁ/ | inchangés | `partù`, `arivé` | S·ex |
+| /ɥ/ | `u` (devant voyelle) | `muèt` ← muette | S·ex |
 | /ŋ/ | `ng` | `parkĩng` ← parking | P |
 
 ### 5.2. La notation de la nasalité, et le cas du tilde
@@ -261,9 +272,10 @@ son. Deux lectures sont alors possibles :
 
 - **Option A (conventionnelle).** On assume que le tilde se pose sur la lettre de la
   graphie usuelle (`ã, õ, ĩ, ũ`). Lecture facile pour un francophone, mais `ĩ` et `ũ`
-  sont deux exceptions au principe « une lettre = un son ».
+  cessent d'être compositionnels : le tilde n'y nasalise plus la voyelle de la lettre
+  de base.
 - **Option B (compositionnelle).** On pose le tilde sur la voyelle orale réelle :
-  `ã`, `õ`, `ẽ` (nasale de /ɛ/, écrite `è`/`é`) et `œ̃` (nasale de /œ/, écrite `œ`).
+  `ã`, `õ`, `ẽ` (nasale de /ɛ/, de la série écrite `é`/`è`) et `œ̃` (nasale de /œ/, écrite `œ`).
   Entièrement régulière, mais la base s'écarte de l'habitude (*pain* → `pẽ`, *un* →
   `œ̃`).
 
@@ -281,14 +293,23 @@ complétée pour les finales :
 1. **Syllabe fermée** (la voyelle est suivie d'une consonne prononcée) → `è` (/ɛ/) :
    *mère* → `mèr`, *fête* → `fèt`, *sec* → `sèk`, *quelque* → `kèlk`, *guerre* → `gèr`,
    *avec* → `avèk`.
-2. **Syllabe ouverte non finale** → `é` (/e/) : *été*, *vérité*, *manger* → `mãjé`.
+2. **Syllabe ouverte non finale** → `é` (/e/) par défaut, conformément à la **loi de
+   position** (cf. Tranel, 1987) : *vérité* → `vérité`, *délicat* → `délika`. La loi
+   est une tendance très forte, non un absolu : un résidu lexical prononce /ɛ/ en
+   syllabe ouverte non finale — *maison* → `mèzõ`, *aimait* → `èmè` — et l'on écrit
+   alors `è`, la voyelle réelle.
 3. **Syllabe finale ouverte** → on écrit la voyelle réellement prononcée : `é` si /e/
    (*manger* → `mãjé`, *arrivés* → `arivé`), `è` si /ɛ/ (*mais* → `mè`, *plaît* → `plè`,
    *français* → `fransè`, *c'est* → `sè`).
 
 Cette règle fait de é/è une opposition **phonémique** (bijective), et non un choix
 arbitraire. Elle corrige au passage deux incohérences de la note d'origine, qui
-écrivait `fransé` et `vé` pour des /ɛ/ : ce sont en réalité `fransè` et `vè`.
+écrivait `fransé` et `vé` pour des /ɛ/ : ce sont en réalité `fransè` et `vè`. On
+notera que la note (« juste quand c'est important ») pourrait aussi se lire plus
+littéralement : ne noter é/è qu'en finale ouverte — position où le contraste /e/–/ɛ/
+est le plus distinctif — et écrire `e` ailleurs. Cette lecture plus économique n'est
+pas retenue : elle ferait de `e` une lettre triplement polysémique (/ə/, /e/, /ɛ/) et
+sacrifierait la phonémicité de l'écrit (P1).
 
 ### 5.4. Les semi-voyelles et le cas /ɥ/
 
@@ -299,9 +320,12 @@ arbitraire. Elle corrige au passage deux incohérences de la note d'origine, qui
 
 La lecture de `u` est donc **contextuelle** : /y/ seul, /ɥ/ devant une voyelle. C'est
 la principale entorse à la bijection stricte (elle est déterministe, donc sans coût de
-décodage). Reste le cas rare du **hiatus** /y.i/ (*ambiguïté*), où le `u` n'est pas un
-glide ; la note n'a pas de marque pour cela — un tréma (`ü`) ou une graphie dédiée
-serait nécessaire (cf. §9).
+décodage). *Ambiguïté* ne fait pas exception : la prononciation standard est
+/ɑ̃.bi.gɥi.te/, avec le glide /ɥ/ — d'où `ãbiguité`, sur le modèle de *nuit* et
+*huit*. Reste le cas rare du **hiatus** où le `u` est un /y/ plein devant une voyelle
+(surtout entre les mots : *tu as* → `tu a`, *lu et relu*), où la règle de lecture
+suggérerait à tort un glide ; la note n'a pas de marque pour cela — un tréma (`ü`) ou
+une graphie dédiée serait nécessaire (cf. §9).
 
 ### 5.5. Le cas /ɲ/ et /nj/
 
@@ -310,8 +334,12 @@ aussi `ny` : *pagne* → `pany`, *panier* → `panyé` ; *agneau* → `anyo`, *m
 `manyétik`, *manier* → `manyé`. Il y a donc **fusion** de /ɲ/ et de /nj/.
 
 Cette fusion n'est pas un défaut : le contraste /ɲ/ ~ /nj/ est **marginal en français**
-— les paires minimales courantes opposent /ɲ/ à /n/ (*peigne* /pɛɲ/ vs *penne* /pɛn/),
-non à /nj/. La fusion est cohérente avec les autres fusions du système (o/ɔ, a/ɑ). Et
+(cf. Tranel, 1987) — les paires minimales courantes opposent /ɲ/ à /n/ (*peigne*
+/pɛɲ/ vs *penne* /pɛn/), non à /nj/ ; les rares rapprochements entre les deux
+(*oignon* /ɔɲɔ̃/ ~ *union* /ynjɔ̃/) ne sont même pas minimaux. La fusion s'accorde avec
+l'esprit des autres neutralisations du système (o/ɔ, a/ɑ), avec cette différence
+qu'elle fusionne un phonème avec une séquence de deux phonèmes — c'est la quatrième
+exception déclarée (§3.3). Et
 les mots ne se confondent pas : ce qui les distingue, c'est la voyelle qui suit (`pany`
 vs `panyé`). Le point soulevé en relecture (« pagne → pany, panier → panyé : où est le
 problème ? ») est donc résolu : **il n'y a pas de problème, à condition d'énoncer la
@@ -322,8 +350,13 @@ fusion** /ɲ/ ~ /nj/ sous le graphème `ny`.
 ## 6. Règles d'écriture complémentaires
 
 1. **Digrammes et trigrammes remplacés** : `ch`→`h` ; `gn`→`ny` ; `ill`→`y` ;
-   `ou`→`ù` ; `qu`, `c` (dur)→`k` ; `g`/`gu` (dur)→`g` ; `ph`→`f` ; `ai`, `ei`→`è` ;
-   `au`, `eau`→`o` ; `oi`→`wa` ; `oin`→`wĩ` ; `ui`→`wi` ; `eu`, `œu`→`œ`.
+   `ou`→`ù` ; `qu`, `c` (dur)→`k` ; `g`/`gu` (dur)→`g` ; `ph`→`f` ; `ai`, `ei`→`è`
+   ou `é` selon la règle §5.3 (*mais* → `mè`, *j'ai* → `jé`) ; `au`, `eau`→`o` ;
+   `oi`→`wa` ; `oin`→`wĩ` ; `ui`→`ui` (le `u` y vaut /ɥ/ devant voyelle, §5.4 :
+   *huit* → `uit`, *cuisseau* → `kuiso`) ; `eu`, `œu`→`œ` (sauf valeur /y/ : *il eut*
+   → `il ù`). Ces correspondances sont des repères : la transcription suit la
+   prononciation (§6.1), et plusieurs de ces graphies valent pour deux sons selon le
+   mot.
 2. **Consonnes finales muettes supprimées** : *partout*→`partù`, *arrivés*→`arivé`.
 3. **Lettres étymologiques muettes supprimées** : *doigt*→`dwa`, *subtil*→`sutil`.
 4. **Pas d'allomorphie graphique** : un mot ne s'élide pas selon le contexte.
@@ -345,7 +378,7 @@ ordonnées :
 
 Les points 1 et 4 supposent un découpage syllabique et une connaissance de la
 prononciation : la transcription automatique exige donc un lexique prononçant (du type
-du *Lexique* ou de Lexique3). C'est la principale dépendance d'une implémentation.
+de *Lexique 3*). C'est la principale dépendance d'une implémentation.
 
 ---
 
@@ -377,15 +410,20 @@ La *dictée de Mérimée* (1857) sert de test classique aux projets de réforme 
 l'a transcrite intégralement. On en donne ici la première phrase :
 
 > Usuel : « Pour parler sans ambiguïté, ce dîner à Sainte-Adresse, près du Havre,
-> malgré les effluves embaumés de la mer, malgré les vins de très bons crus, fut un
+> malgré les effluves embaumés de la mer, malgré les vins de très bons crus, les
+> cuisseaux de veau et les cuissots de chevreuil prodigués par l'amphitryon, fut un
 > vrai guêpier. »
 >
-> Ékritur : `Pur parlé sã ãbigüité, se diné a Sainte-Adresse, prè du Havre, malgré lé
-> efluv ãbomé de la mèr, malgré lé vĩ de trè bõ kru, fu ĩ vrè gèpyé.`
+> Ékritur : `Pùr parlé sã ãbiguité, se diné a Sainte-Adresse, prè du Havre, malgré lé
+> efluv ãbomé de la mèr, malgré lé vĩ de trè bõ kru, lé kuiso de vo é lé kuiso de
+> hevrœy prodigé par l'ãfitriyõ, fu ĩ vrè gèpyé.`
 
-*(Transcription illustrative, à relire. `Sainte-Adresse` et `Havre` restent en graphie
-d'origine : toponymes, P7. `ambiguïté` illustre le hiatus /y.i/ non couvert par le
-système — `ü` est ici une marque ad hoc.)*
+*(Transcription illustrative, revue et corrigée. `Sainte-Adresse` et `Havre` restent
+en graphie d'origine : toponymes, P7. *Ambiguïté*, prononcé /ɑ̃.bi.gɥi.te/, s'écrit
+`ãbiguité` : le `u` y vaut /ɥ/ devant voyelle comme dans *nuit* ou *huit* (§5.4) —
+la version antérieure de ce texte, `ãbigüité` avec tréma ad hoc, était fautive. La
+phrase fournit au passage un homophone supplémentaire : *cuisseaux* et *cuissots*,
+tous deux /kɥiso/, se confondent en `kuiso`, comme *sain/sein/cin* en `sĩ`.)*
 
 ### 7.4. Effet sur la longueur des mots
 
@@ -414,7 +452,7 @@ qu'indicative : elle doit être refaite sur un corpus étiqueté (cf. §9).
 
 Le cœur du système est **régulier** : notation nasale par tilde, suppression des
 lettres muettes, digrammes remplacés par des symboles univoques. La bijection est
-atteinte **par défaut**, avec trois exceptions déclarées (§3.3). C'est un résultat
+atteinte **par défaut**, avec quatre exceptions déclarées (§3.3). C'est un résultat
 honnête : très peu de systèmes phonémiques réels sont parfaitement biunivoques, et
 l'important est que les exceptions soient **énumérées** plutôt que niées.
 
@@ -436,7 +474,8 @@ fréquents.
 ### 8.3. Variation dialectale
 
 Une notation unique ne peut convenir à toute la francophonie : la distinction /œ̃/–/ɛ̃/
-(préservée au Québec), l'ouverture de /e/ en finale, le maintien du schwa varient selon
+(préservée au Québec, en Belgique, en Suisse), l'ouverture de /e/ en finale, le
+maintien du schwa varient selon
 les aires. D'où l'importance de fixer une **variété de référence** (§4.1) et d'admettre
 des **variantes locales** — la note prévoit d'ailleurs explicitement `ũ` pour la
 distinction québécoise *brun* / *brin*.
@@ -466,14 +505,14 @@ et d'une tout autre portée que les rectifications de 1990.
 
 ## 9. Limites et travail futur
 
-1. **Arbitrer les trois exceptions** (§3.3) : nasale /œ̃/ (`ĩ`/`ũ` ou `œ̃`), lecture de
-   `u`, convention du tilde (§5.2).
-2. **Traiter le hiatus** /y.i/ (*ambiguïté*), non couvert.
+1. **Arbitrer les quatre exceptions** (§3.3) : nasale /œ̃/ (`ĩ`/`ũ` ou `œ̃`), lecture de
+   `u`, convention du tilde (§5.2), fusion `ny` (/ɲ/~/nj/, §5.5).
+2. **Traiter le hiatus** où un `u` plein rencontre une voyelle (*tu as*), non couvert.
 3. **Figer l'inventaire** : table phonème→graphème fermée, sur une variété de référence
    explicite.
 4. **Écrire un transcripteur de référence** (règles du §6.1), condition d'une évaluation
    reproductible.
-5. **Constituer un corpus de test** (dictée de Mérimée, *Lexique*), et mesurer la part
+5. **Constituer un corpus de test** (dictée de Mérimée, *Lexique 3*), et mesurer la part
    de mots dont la transcription est **déterminée sans ambiguïté**.
 6. **Évaluer quantitativement** : longueur moyenne des mots, homophonie, lisibilité,
    coût d'apprentissage, par comparaison avec l'orthographe usuelle et les systèmes
@@ -486,7 +525,7 @@ et d'une tout autre portée que les rectifications de 1990.
 Ékritur est une proposition **claire et largement cohérente** de graphie phonémique du
 français. En formalisant ses principes et en comblant ses blancs — règle é/è, traitement
 des nasales, des glides, de /ɲ/ — on obtient une spécification **testable**, dont les
-trois exceptions sont explicites et les points ouverts identifiés. Son intérêt dépasse
+quatre exceptions sont explicites et les points ouverts identifiés. Son intérêt dépasse
 la seule simplification graphique : il pose la question, ancienne et toujours vive, du
 **lien entre l'écrit et le son**, et de ce qu'on gagne — ou perd — à vouloir qu'ils se
 correspondent exactement.
@@ -505,15 +544,18 @@ correspondent exactement.
 4. Nève, F.-X. (2019). *Alfonic. Écrire sans panique le français sans orthographe*.
    Liège : Now Future, 222 p.
 5. Arrivé, M. (1993). *Réformer l'orthographe ?* Paris : PUF, 233 p.
-6. AIROE (Association pour l'information et la recherche sur les orthographes et les
+6. Tranel, B. (1987). *The Sounds of French: An Introduction to Its Phonetics and
+   Phonology*. Cambridge : Cambridge University Press.
+7. AIROE (Association pour l'information et la recherche sur les orthographes et les
    systèmes d'écriture), fondée en 1983 ; RENOUVO (Réseau pour la nouvelle orthographe
    du français), 2009.
-7. EROFA (Études pour une rationalisation de l'orthographe française aujourd'hui),
+8. EROFA (Études pour une rationalisation de l'orthographe française aujourd'hui),
    Claude Gruaz.
-8. Mouvement Ortograf, fondé par Mario Périard (2005).
-9. *Lé règl de mõ ékritur*, note de @Hector le chien vert, 11 novembre 2026 (source).
-10. Wikipédia (fr), articles « Alfonic » et « Rectifications orthographiques du français
-    en 1990 » (consultés le 2 décembre 2026), pour la mise en contexte.
+9. Mouvement Ortograf, fondé par Mario Périard (2005).
+10. *Lé règl de mõ ékritur*, note de @Hector le chien vert, 11 novembre 2026 (source).
+11. Wikipédia (fr), articles « Alfonic », « Dictée de Mérimée » et « Rectifications
+    orthographiques du français en 1990 » (consultés les 2-3 décembre 2026), pour la
+    mise en contexte.
 
 ---
 
