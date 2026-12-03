@@ -477,3 +477,229 @@ code {
     font-size: 1.8rem;
   }
 }
+
+/* --- Papiers (préprints) --- */
+.paper {
+  max-width: 100%;
+}
+
+.paper-head {
+  text-align: center;
+  padding-bottom: 1.75rem;
+  border-bottom: 1px solid var(--line);
+  margin-bottom: 2rem;
+}
+
+.paper-kicker {
+  font-family: var(--mono);
+  font-size: 0.7rem;
+  text-transform: uppercase;
+  letter-spacing: 0.16em;
+  color: var(--accent);
+  margin: 0 0 1rem;
+}
+
+.paper-title {
+  font-size: 2.3rem;
+  line-height: 1.15;
+  margin: 0 0 0.5rem;
+}
+
+.paper-subtitle {
+  font-size: 1.25rem;
+  font-style: italic;
+  color: var(--muted);
+  margin: 0 0 1.25rem;
+}
+
+.paper-authors {
+  font-size: 1.1rem;
+  margin: 0 0 0.4rem;
+}
+
+.paper-date {
+  font-family: var(--mono);
+  font-size: 0.7rem;
+  text-transform: uppercase;
+  letter-spacing: 0.12em;
+  color: var(--muted);
+  margin: 0;
+}
+
+.paper-abstract {
+  background: var(--code-bg);
+  border-left: 3px solid var(--accent);
+  padding: 1.25rem 1.5rem;
+  margin: 0 0 1.5rem;
+}
+
+.paper-abstract h2 {
+  font-family: var(--mono);
+  font-size: 0.7rem;
+  text-transform: uppercase;
+  letter-spacing: 0.14em;
+  color: var(--muted);
+  margin: 0 0 0.6rem;
+}
+
+.paper-abstract p {
+  font-size: 1.02rem;
+  line-height: 1.65;
+  margin: 0;
+  text-align: justify;
+  hyphens: auto;
+}
+
+.paper-keywords {
+  font-family: var(--mono);
+  font-size: 0.72rem;
+  color: var(--muted);
+  margin: 0 0 2.5rem;
+}
+
+.paper-keywords span {
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  color: var(--accent);
+  margin-right: 0.6rem;
+}
+
+.paper-body p {
+  font-size: 1.06rem;
+  line-height: 1.72;
+  margin: 0 0 1.1rem;
+  text-align: justify;
+  hyphens: auto;
+}
+
+.paper-body h2 {
+  font-size: 1.45rem;
+  margin: 2.5rem 0 0.85rem;
+  padding-top: 0.5rem;
+  border-top: 1px solid var(--line);
+}
+
+.paper-body h3 {
+  font-size: 1.12rem;
+  margin: 1.75rem 0 0.5rem;
+}
+
+.paper-body a {
+  text-decoration: underline;
+  text-decoration-color: var(--line);
+  text-underline-offset: 0.15em;
+}
+
+.paper-body a:hover {
+  text-decoration-color: var(--accent);
+}
+
+.paper-body blockquote {
+  margin: 1.4rem 0;
+  padding-left: 1.25rem;
+  border-left: 2px solid var(--accent);
+  color: var(--muted);
+  font-style: italic;
+}
+
+.paper-body blockquote p {
+  font-size: 1rem;
+  margin-bottom: 0.6rem;
+}
+
+.paper-body table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 1.5rem 0;
+  font-size: 0.92rem;
+}
+
+.paper-body th,
+.paper-body td {
+  border: 1px solid var(--line);
+  padding: 0.45rem 0.6rem;
+  text-align: left;
+  vertical-align: top;
+}
+
+.paper-body th {
+  font-family: var(--mono);
+  font-size: 0.68rem;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: var(--muted);
+  background: var(--code-bg);
+}
+
+.paper-body code {
+  font-family: var(--mono);
+  font-size: 0.85em;
+}
+
+.paper-body :not(pre) > code {
+  background: var(--code-bg);
+  padding: 0.08em 0.3em;
+  border-radius: 3px;
+}
+
+.paper-body pre {
+  background: var(--code-bg);
+  padding: 1rem 1.15rem;
+  border-radius: 4px;
+  overflow-x: auto;
+  font-size: 0.82rem;
+  line-height: 1.6;
+}
+
+.paper-body ol,
+.paper-body ul {
+  font-size: 1.06rem;
+  line-height: 1.7;
+  padding-left: 1.3rem;
+}
+
+.paper-body li {
+  margin: 0.3rem 0;
+}
+
+.paper-back {
+  margin-top: 3rem;
+  padding-top: 1.25rem;
+  border-top: 1px solid var(--line);
+  font-size: 1rem;
+}
+
+@media print {
+  body {
+    background: #fff;
+    color: #000;
+    font-size: 11pt;
+  }
+
+  .masthead,
+  .colophon,
+  .paper-back,
+  .site-nav {
+    display: none;
+  }
+
+  main {
+    max-width: none;
+    padding: 0;
+  }
+
+  .paper-body h2 {
+    page-break-after: avoid;
+  }
+
+  .paper-body table,
+  .paper-body blockquote,
+  .paper-abstract {
+    page-break-inside: avoid;
+  }
+
+  .paper-body a {
+    color: #000;
+    text-decoration: none;
+  }
+}

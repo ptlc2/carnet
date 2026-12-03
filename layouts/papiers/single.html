@@ -1,0 +1,32 @@
+{{ define "main" }}
+<article class="paper">
+  <header class="paper-head">
+    <p class="paper-kicker">{{ .Params.paper_type | default "Papier" }}{{ with .Params.paper_version }} · {{ . }}{{ end }}</p>
+    <h1 class="paper-title">{{ .Title }}</h1>
+    {{ with .Params.subtitle }}<p class="paper-subtitle">{{ . }}</p>{{ end }}
+    {{ with .Params.authors }}<p class="paper-authors">{{ delimit . " · " }}</p>{{ end }}
+    <p class="paper-date">{{ .Date | time.Format ":date_long" }}</p>
+  </header>
+
+  {{ with .Params.abstract }}
+  <section class="paper-abstract">
+    <h2>Résumé</h2>
+    <p>{{ . }}</p>
+  </section>
+  {{ end }}
+
+  {{ with .Params.keywords }}
+  <p class="paper-keywords"><span>Mots-clés</span>{{ delimit . " · " }}</p>
+  {{ end }}
+
+  <div class="paper-body">
+    {{ .Content }}
+  </div>
+
+  {{ with .GetTerms "tags" }}
+  <ul class="tags">{{ range . }}<li><a href="{{ .RelPermalink }}">{{ .LinkTitle }}</a></li>{{ end }}</ul>
+  {{ end }}
+
+  <p class="paper-back"><a href="{{ "papiers/" | relURL }}">← Tous les papiers</a></p>
+</article>
+{{ end }}
