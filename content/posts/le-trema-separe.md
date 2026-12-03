@@ -12,13 +12,13 @@ Prenez « mais ». Posez deux points sur le i, et vous obtenez « maïs ». Le m
 
 En français, le tréma se pose sur les voyelles qui, sans lui, formeraient un [digramme](https://fr.wikipedia.org/wiki/Tr%C3%A9ma_en_fran%C3%A7ais), c'est-à-dire une paire de lettres notant un seul son. La règle est stable : les deux points vont sur la seconde voyelle du couple. Dans « mais », le « ai » vaut le son unique [ɛ] ; dans « maïs », le « aï » en vaut deux, un [a] puis un [i]. Le tréma dit simplement : ne les collez pas. On le retrouve dans « [naïf](https://fr.wikipedia.org/wiki/Na%C3%AFf) », « haïr », « ouïe », « aïeul », « [Noël](https://fr.wikipedia.org/wiki/No%C3%ABl) », « [Israël](https://fr.wikipedia.org/wiki/Isra%C3%ABl) ».
 
-Le signe sert aussi après un g ou un q, là où un « u » se tait d'ordinaire. Dans « aiguë », le « gu » note le son [ɡ] et le u ne s'entend pas ; les points sur le e préviennent qu'ici, exceptionnellement, il se prononce. « Ambiguë », « contiguë » suivent la même règle.
+Le signe sert aussi après un g ou un q, là où un « u » se tait d'ordinaire. Dans « guerre », le « gu » note le son [ɡ] et le u ne s'entend pas ; dans « aiguë », les points sur le e préviennent qu'ici, exceptionnellement, le u se prononce. « Ambiguë », « contiguë » suivent la même règle.
 
 Et parfois, le tréma fait le contraire de ce qu'on attend : il signale une voyelle muette. « de [Staël](https://fr.wikipedia.org/wiki/Germaine_de_Sta%C3%ABl) » se dit [stal], « [Saint-Saëns](https://fr.wikipedia.org/wiki/Camille_Saint-Sa%C3%ABns) » se dit [sɛ̃sɑ̃s]. Les deux points y sont la trace d'un ancien e qui s'est tu. Un fossile dans l'orthographe, gardé par des familles qui n'ont jamais voulu l'effacer.
 
 ## Le même signe, un autre métier
 
-En allemand, le même dessin fait tout autre chose. L'[umlaut](https://fr.wikipedia.org/wiki/Umlaut) ne sépare pas : il transforme. Le « ü » de « über » n'est pas un « u » suivi d'un « e », c'est une voyelle nouvelle, plus fermée, plus en avant dans la bouche. Le « ä » de « Mädchen » n'est pas un « a » et un « e » ; c'est un autre son. Les deux points, ici, ne disent pas « prononcez les deux », ils disent « ce n'est plus la même voyelle ».
+En allemand, le même dessin fait tout autre chose. L'[umlaut](https://fr.wikipedia.org/wiki/Umlaut) ne sépare pas : il transforme. Le « ü » de « über » n'est pas un « u » suivi d'un « e », c'est une voyelle nouvelle, tirée vers l'avant de la bouche. Le « ä » de « Mädchen » n'est pas un « a » et un « e » ; c'est un autre son. Les deux points, ici, ne disent pas « prononcez les deux », ils disent « ce n'est plus la même voyelle ».
 
 La différence éclate dans les emprunts. « [maelström](https://fr.wikipedia.org/wiki/Maelstr%C3%B6m) » et « [Ångström](https://fr.wikipedia.org/wiki/Angstr%C3%B6m) » sont entrés en français avec leur signe germanique, et personne ne songe à séparer les voyelles : on prononce un son, pas deux. Le français a emprunté le dessin sans adopter son mode d'emploi.
 
@@ -26,7 +26,7 @@ Chaque langue a d'ailleurs son secours quand le signe manque. En allemand, faute
 
 ## La lettre introuvable
 
-Reste une bizarrerie. Le tréma peut se poser sur un e, un i, un u, un y. Sur le y, il ne sert presque à rien : aucun nom commun français ne contient « ÿ ». On ne le croise que dans des noms propres, et presque tous des lieux. [Aÿ](https://fr.wikipedia.org/wiki/A%C3%BF_\(Marne\)), en Champagne, [L'Haÿ-les-Roses](https://fr.wikipedia.org/wiki/L%27Ha%C3%BF-les-Roses), en banlieue parisienne, Moÿ-de-l'Aisne, Faÿ-lès-Nemours. Le « ÿ » est une lettre de carte, pas de dictionnaire.
+Reste une bizarrerie. Le tréma peut se poser sur un e, un i, un u, un y. Sur le y, il ne sert presque à rien : aucun nom commun français ne contient « ÿ ». On ne le croise guère que dans des noms propres : des lieux, comme [Aÿ](https://fr.wikipedia.org/wiki/A%C3%BF_\(Marne\)), en Champagne, [L'Haÿ-les-Roses](https://fr.wikipedia.org/wiki/L%27Ha%C3%BF-les-Roses), en banlieue parisienne, Moÿ-de-l'Aisne, Faÿ-lès-Nemours, mais aussi des patronymes, comme le poète Pierre Louÿs ou la famille de Croÿ. Le « ÿ » n'est pas une lettre de dictionnaire, c'est une lettre de noms propres.
 
 ## La réforme qui déplace les points
 
