@@ -83,12 +83,12 @@ de l'Alfonic) montre que la parenté est réelle mais partielle.
 | --- | --- | --- |
 | /ʃ/ (ch) | `h` | `h` |
 | /ɲ/ (gn) | `ny` | `ny` |
-| nasalité | tréma (ä, ë, ö), puis tilde (ã, ẽ, õ) | tilde (ã, õ, ĩ, ũ) |
+| nasalité | tréma (ä, ë, ö), puis tilde (ã, ẽ, õ) | tilde (ã, õ, ẽ, œ̃) |
 | /ø, œ/ (eu) | `x`, puis `œ` | `œ` |
 | /k/ | `c` | `k` |
 | /u/ (ou) | `w` | `ù` |
 | /j/ | `i` (souvent), `y` (consonne) | `y` |
-| /ɛ̃/ | `ë` (tréma sur e) | `ĩ` |
+| /ɛ̃/ | `ë` (tréma sur e) | `ẽ` |
 | /ə/ (schwa) | `x` (comme /ø, œ/), puis non noté / apostrophe | `e` |
 | /y/ (u) | `u` | `u` |
 
@@ -96,7 +96,7 @@ de l'Alfonic) montre que la parenté est réelle mais partielle.
 au tilde y substitue `ñ`), `œ` pour /ø, œ/ (évolution), et l'idée de surmonter la
 voyelle nasale d'un signe — tréma d'abord (ä, ë, ö), tilde ensuite. **Divergences :**
 /k/ (`c` vs `k`), /u/ (`w` vs `ù`), /ɛ̃/ (`ë` vs
-`ĩ`), /j/ (`i`/`y` vs `y`), et le traitement du schwa — fusionné à /ø, œ/ sous `x`
+`ẽ`), /j/ (`i`/`y` vs `y`), et le traitement du schwa — fusionné à /ø, œ/ sous `x`
 dans l'Alfonic original, non noté ou apostrophé ensuite. Ékritur est donc un **parent
 proche, non un clone** : il partage la famille phonologique et plusieurs conventions,
 mais fait des choix de lettres distincts. La principale différence de doctrine est
@@ -124,23 +124,20 @@ principe fondateur, dont découlent les autres.
 - **P6 — Distinction é/è minimale.** La différence entre /e/ et /ɛ/ n'est notée que
   lorsqu'elle est pertinente (voir §5.3).
 - **P7 — Emprunts.** Les emprunts entrés dans le français courant sont transcrits
-  (*wikènd*, *imèl*, *parkĩng* — la note écrivait *parkĩg*, corrigé d'après /ŋ/ →
+  (*wikènd*, *imèl*, *parkẽng* — la note écrivait *parkẽg*, corrigé d'après /ŋ/ →
   `ng`, §5.1) ; les noms propres et les mots vraiment étrangers gardent leur graphie
   d'origine (*Google*, *mindset*).
 
-### 3.3. Portée : une bijection « par défaut »
+### 3.3. Portée : une bijection sur un inventaire fusionné
 
-P1 est énoncé comme absolu, mais le système comporte quatre **exceptions déclarées** :
+P1 est énoncé comme absolu, et — avec les choix retenus (tilde **compositionnel**, §5.2 ; `w` pour les deux glides, §5.4) — il l'est : le système est **biunivoque**. Il ne triche pas : il opère sur un **inventaire fusionné**, dont les neutralisations sont déclarées.
 
-1. la double notation de la nasale /œ̃/ (`ĩ` ou `ũ`) ;
-2. la lecture contextuelle du `u` (`/y/` seul, `/ɥ/` devant une voyelle, §5.4) ;
-3. le traitement conventionnel du tilde sur les nasales (§5.2) ;
-4. la fusion de /ɲ/ et de la séquence /nj/ sous le graphème `ny` (§5.5).
+- a/ɑ → `a`, o/ɔ → `o`, ø/œ → `œ` ;
+- /ɛ̃/ et /œ̃/ → `ẽ` (la distinction *brun* / *brin* reste possible par `œ̃`, §5.2) ;
+- /w/ et /ɥ/ → `w` (§5.4) ;
+- /ɲ/ et la séquence /nj/ → `ny` (§5.5).
 
-Il faut donc parler d'une bijection **par défaut**, avec exceptions explicites. Cette
-mise au point n'affaiblit pas le système : elle le rend **falsifiable**. Un système qui
-prétendrait à une bijection parfaite sans énumérer ses exceptions serait, lui,
-incohérent.
+Chaque phonème fusionné a donc un graphème, et chaque graphème un phonème. Les seules « exceptions » sont ces neutralisations, plus le traitement des emprunts (P7).
 
 ---
 
@@ -182,17 +179,16 @@ phonologie du français standard y maintient des oppositions, fussent-elles marg
 | API | Exemple | Ékritur |
 | --- | --- | --- |
 | /ɑ̃/ | *content* | `ã` |
-| /ɛ̃/ | *pain* | `ĩ` |
+| /ɛ̃/ | *pain* | `ẽ` |
 | /ɔ̃/ | *mon* | `õ` |
-| /œ̃/ | *brun, un* | `ĩ` (fusion) **ou** `ũ` (variante) |
+| /œ̃/ | *brun, un* | `ẽ` (fusion) **ou** `œ̃` (variante) |
 
 **Semi-voyelles (glides)**
 
 | API | Exemple | Ékritur |
 | --- | --- | --- |
 | /j/ | *fille* | `y` |
-| /w/ | *oui* | `w` |
-| /ɥ/ | *nuit, muet* | `u` (devant voyelle, §5.4) |
+| /w, ɥ/ | *oui, nuit, muet* | `w` |
 
 **Consonnes**
 
@@ -225,8 +221,8 @@ La colonne *Statut* distingue : **(S)** — explicitement dans la note d'origine
 | --- | --- | --- | --- |
 | /ɑ̃/ | `ã` | `kõtã` ← content | S |
 | /ɔ̃/ | `õ` | `mõ` ← mon | S |
-| /ɛ̃/ | `ĩ` | `pĩ` ← pain | S |
-| /œ̃/ | `ĩ` / `ũ` | `ĩ om` ← un homme | S |
+| /ɛ̃/ | `ẽ` | `pẽ` ← pain | S |
+| /œ̃/ | `ẽ` / `œ̃` | `ẽ om` ← un homme | S |
 | /u/ | `ù` | `partù` ← partout | S |
 | /ʃ/ | `h` | `hoz` ← chose | S |
 | /j/ | `y` | `fiy` ← fille | S |
@@ -239,50 +235,31 @@ La colonne *Statut* distingue : **(S)** — explicitement dans la note d'origine
 | /g/ | `g` | `gèr` ← guerre | S |
 | /ʒ/ | `j` | `mãjé` ← manger | S |
 | /z/ | `z` | `hoz` ← chose | S·ex |
-| /w/ | `w` | `wi` ← oui | S·ex |
+| /w, ɥ/ | `w` | `wi` ← oui ; `nwit` ← nuit | S·ex |
 | /y/ | `u` | `tu` ← tu | S·ex |
 | /a, i, o/ | `a, i, o` | `sa`, `vi`, `om` | S·ex |
 | /ə/ | `e` | `je` ← je | S·ex |
 | /p, b, t, d, f, v, m, n, l, ʁ/ | inchangés | `partù`, `arivé` | S·ex |
-| /ɥ/ | `u` (devant voyelle) | `muèt` ← muette | S·ex |
-| /ŋ/ | `ng` | `parkĩng` ← parking | P |
+| /ŋ/ | `ng` | `parkẽng` ← parking | P |
 
-### 5.2. La notation de la nasalité, et le cas du tilde
+### 5.2. La notation de la nasalité : un tilde compositionnel
 
-La règle est cohérente : la voyelle nasale est écrite avec un **tilde**, **sans
-consonne nasale qui suive** (`content` → `kõtã`) ; quand le *n*/*m* est réellement
-prononcé, la voyelle reste orale et la consonne s'écrit (`bonne` → `bon`, `homme` →
-`om`). C'est une notation élégante, qui absorbe le *n*/*m* nasal dans le tilde.
+La voyelle nasale est écrite avec un **tilde**, **sans consonne nasale qui suive** (`content` → `kõtã`) ; quand le *n*/*m* est réellement prononcé, la voyelle reste orale et la consonne s'écrit (`bonne` → `bon`, `homme` → `om`). Le *n*/*m* nasal est donc absorbé dans le tilde.
 
-Mais il faut être précis sur ce que le tilde « fait ». Si l'on pose que le tilde
-**nasalise le son de la lettre de base** (ã = nasale de /a/, etc.), alors deux des
-quatre nasales sont régulières et deux ne le sont pas :
+Le choix retenu est **compositionnel** : le tilde nasalise la voyelle de la lettre de base.
 
-| Graphème | Base | Nasale attendue | Nasale réelle | Régulier ? |
-| --- | --- | --- | --- | --- |
-| `ã` | a (/a/) | /ã/ ≈ /ɑ̃/ | /ɑ̃/ | oui |
-| `õ` | o (/o, ɔ/) | /õ/ ≈ /ɔ̃/ | /ɔ̃/ | oui |
-| `ĩ` | i (/i/) | /ĩ/ | /ɛ̃/ | **non** |
-| `ũ` | u (/y/) | /ỹ/ | /œ̃/ | **non** |
+| Graphème | Base | Nasale |
+| --- | --- | --- |
+| `ã` | a (/a/) | /ɑ̃/ |
+| `õ` | o (/o, ɔ/) | /ɔ̃/ |
+| `ẽ` | e (/e, ɛ/, série `é`/`è`) | /ɛ̃/ |
+| `œ̃` | œ (/ø, œ/) | /œ̃/ |
 
-Autrement dit, **`ĩ` pose exactement le même problème que `ũ`** : dans les deux cas, la
-lettre de base ne correspond pas à la voyelle orale de la nasale. La note d'origine
-choisit la base d'après l'**orthographe usuelle** (in → `ĩ`, un → `ũ`), non d'après le
-son. Deux lectures sont alors possibles :
+Chaque nasale s'obtient donc en surmontant d'un tilde la lettre de sa voyelle orale : `ã`, `õ`, `ẽ`, `œ̃`. Le système y gagne une régularité complète (P1), au prix d'une base qui s'écarte de l'habitude graphique : *pain* → `pẽ`, *un* → `œ̃`, là où la graphie usuelle suggère *in* et *un*.
 
-- **Option A (conventionnelle).** On assume que le tilde se pose sur la lettre de la
-  graphie usuelle (`ã, õ, ĩ, ũ`). Lecture facile pour un francophone, mais `ĩ` et `ũ`
-  cessent d'être compositionnels : le tilde n'y nasalise plus la voyelle de la lettre
-  de base.
-- **Option B (compositionnelle).** On pose le tilde sur la voyelle orale réelle :
-  `ã`, `õ`, `ẽ` (nasale de /ɛ/, de la série écrite `é`/`è`) et `œ̃` (nasale de /œ/, écrite `œ`).
-  Entièrement régulière, mais la base s'écarte de l'habitude (*pain* → `pẽ`, *un* →
-  `œ̃`).
+La note d'origine avait fait le choix inverse (conventionnel) : `ĩ` pour /ɛ̃/ (calqué sur *in*), `ũ` pour /œ̃/ (calqué sur *un*). C'était plus immédiatement lisible pour un francophone, mais `ĩ` et `ũ` n'étaient plus compositionnels — le tilde n'y nasalise pas la voyelle de la lettre de base. Le choix compositionnel a été préféré pour la régularité.
 
-**Décision retenue :** on garde l'**option A** (celle de la note), en l'énonçant pour ce
-qu'elle est — une **convention** fondée sur la graphie usuelle, non une règle
-« nasale de la lettre ». L'option B reste la variante strictement régulière, à
-considérer si la bijection parfaite prime sur la lisibilité immédiate.
+**Fusion /œ̃/ ~ /ɛ̃/.** Comme dans la note, la distinction *brun* / *brin* est facultative : par défaut /œ̃/ s'écrit `ẽ` (fusion avec /ɛ̃/), et `œ̃` n'est écrit que par ceux qui font la différence (Québec notamment).
 
 ### 5.3. La distinction é/è
 
@@ -311,21 +288,16 @@ est le plus distinctif — et écrire `e` ailleurs. Cette lecture plus économiq
 pas retenue : elle ferait de `e` une lettre triplement polysémique (/ə/, /e/, /ɛ/) et
 sacrifierait la phonémicité de l'écrit (P1).
 
-### 5.4. Les semi-voyelles et le cas /ɥ/
+### 5.4. Les semi-voyelles
 
-- /j/ → `y` (*fille* → `fiy`), /w/ → `w` (*oui* → `wi`).
-- /ɥ/ → `u` **devant une voyelle** : *muet* → `muè` (et non `muèt` : le *t* n'est
-  prononcé qu'au féminin, *muette* → `muèt`), *nuit* → `nuit`, *lui* → `lui`,
-  *huit* → `uit`.
+Le système a deux lettres de glide :
 
-La lecture de `u` est donc **contextuelle** : /y/ seul, /ɥ/ devant une voyelle. C'est
-la principale entorse à la bijection stricte (elle est déterministe, donc sans coût de
-décodage). *Ambiguïté* ne fait pas exception : la prononciation standard est
-/ɑ̃.bi.gɥi.te/, avec le glide /ɥ/ — d'où `ãbiguité`, sur le modèle de *nuit* et
-*huit*. Reste le cas rare du **hiatus** où le `u` est un /y/ plein devant une voyelle
-(surtout entre les mots : *tu as* → `tu a`, *lu et relu*), où la règle de lecture
-suggérerait à tort un glide ; la note n'a pas de marque pour cela — un tréma (`ü`) ou
-une graphie dédiée serait nécessaire (cf. §9).
+- `y` = /j/ (*fille* → `fiy`) ;
+- `w` = les deux glides arrondis, /w/ et /ɥ/ (*oui* → `wi`, *nuit* → `nwit`, *lui* → `lwi`, *huit* → `wit`, *muet* → `mwè`, *muette* → `mwèt`).
+
+Confier /ɥ/ à `w` plutôt qu'à `u` a un double avantage : `u` reste **pur** /y/ (*tu* → `tu`, *tout* → `tù`), sans lecture contextuelle ; et le système se range en deux glides nets, `y` (palatal) et `w` (arrondi). Le prix est la fusion /w/ ~ /ɥ/ : *fuir* et *fouir*, *huit* et *ouit* deviennent homographes (voir §3.3).
+
+*Ambiguïté* s'écrit donc `ãbigwité` : la prononciation standard est /ɑ̃.bi.gɥi.te/, avec le glide arrondi, noté `w`.
 
 ### 5.5. Le cas /ɲ/ et /nj/
 
@@ -351,11 +323,10 @@ vs `panyé`). La fusion est donc inoffensive en pratique, à condition d'être �
 1. **Digrammes et trigrammes remplacés** : `ch`→`h` ; `gn`→`ny` ; `ill`→`y` ;
    `ou`→`ù` ; `qu`, `c` (dur)→`k` ; `g`/`gu` (dur)→`g` ; `ph`→`f` ; `ai`, `ei`→`è`
    ou `é` selon la règle §5.3 (*mais* → `mè`, *j'ai* → `jé`) ; `au`, `eau`→`o` ;
-   `oi`→`wa` ; `oin`→`wĩ` ; `ui`→`ui` (le `u` y vaut /ɥ/ devant voyelle, §5.4 :
-   *huit* → `uit`, *cuisseau* → `kuiso`) ; `eu`, `œu`→`œ` (sauf valeur /y/ : *il eut*
-   → `il ù`). Ces correspondances sont des repères : la transcription suit la
-   prononciation (§6.1), et plusieurs de ces graphies valent pour deux sons selon le
-   mot.
+   `oi`→`wa` ; `oin`→`wẽ` ; `ui`→`wi` (*huit* → `wit`, *cuisseau* → `kwiso`) ;
+   `eu`, `œu`→`œ` (sauf valeur /y/ : *il eut* → `il ù`) ; `un`, `um`→`ẽ` (ou `œ̃`).
+   Ces correspondances sont des repères : la transcription suit la prononciation
+   (§6.1), et plusieurs de ces graphies valent pour deux sons selon le mot.
 2. **Consonnes finales muettes supprimées** : *partout*→`partù`, *arrivés*→`arivé`.
 3. **Lettres étymologiques muettes supprimées** : *doigt*→`dwa`, *subtil*→`sutil`.
 4. **Pas d'allomorphie graphique** : un mot ne s'élide pas selon le contexte.
@@ -387,20 +358,21 @@ de *Lexique 3*). C'est la principale dépendance d'une implémentation.
 
 | Français usuel | Ékritur (corrigé) |
 | --- | --- |
-| Oui je suis comme ça, mais c'est la vie ! | `Wi je sui kom sa, mè sè la vi !` |
-| Tu as besoin de quelque chose ? | `Tu a bezwĩ de kèlk hoz ?` |
+| Oui je suis comme ça, mais c'est la vie ! | `Wi je swi kom sa, mè sè la vi !` |
+| Tu as besoin de quelque chose ? | `Tu a bezwẽ de kèlk hoz ?` |
 | Les amis sont arrivés. | `Lé ami sõ arivé.` |
 | Je vais à la campagne avec ma fille. | `Je vè a la kãpany avèk ma fiy.` |
 
 Les corrections portent sur *c'est* (`sè`, non `sé`) et *vais* (`vè`, non `vé`),
-conformément à la règle é/è du §5.3.
+conformément à la règle é/è du §5.3, et sur *suis* → `swi`, par la règle des glides
+(§5.4).
 
 ### 7.2. Un passage continu
 
 > Usuel : « Le français n'est pas un désordre ; c'est un ordre ancien, gardé par
 > habitude, et personne n'est pressé de le déranger. »
 >
-> Ékritur : `Le fransè n'è pa ĩ dezordr ; sè ĩ ordr ãsyĩ, gardé par abitud, é pèrson
+> Ékritur : `Le fransè n'è pa ẽ dezordr ; sè ẽ ordr ãsyẽ, gardé par abitud, é pèrson
 > n'è prèsé de le dérãjé.`
 
 ### 7.3. Banc d'essai : la dictée de Mérimée
@@ -413,16 +385,15 @@ l'a transcrite intégralement. On en donne ici la première phrase :
 > cuisseaux de veau et les cuissots de chevreuil prodigués par l'amphitryon, fut un
 > vrai guêpier. »
 >
-> Ékritur : `Pùr parlé sã ãbiguité, se diné a Sainte-Adresse, prè du Havre, malgré lé
-> efluv ãbomé de la mèr, malgré lé vĩ de trè bõ kru, lé kuiso de vo é lé kuiso de
-> hevrœy prodigé par l'ãfitriyõ, fu ĩ vrè gèpyé.`
+> Ékritur : `Pùr parlé sã ãbigwité, se diné a Sainte-Adresse, prè du Havre, malgré lé
+> efluv ãbomé de la mèr, malgré lé vẽ de trè bõ kru, lé kwiso de vo é lé kwiso de
+> hevrœy prodigé par l'ãfitriyõ, fu ẽ vrè gèpyé.`
 
 *(Transcription illustrative, revue et corrigée. `Sainte-Adresse` et `Havre` restent
 en graphie d'origine : toponymes, P7. *Ambiguïté*, prononcé /ɑ̃.bi.gɥi.te/, s'écrit
-`ãbiguité` : le `u` y vaut /ɥ/ devant voyelle comme dans *nuit* ou *huit* (§5.4) —
-la version antérieure de ce texte, `ãbigüité` avec tréma ad hoc, était fautive. La
-phrase fournit au passage un homophone supplémentaire : *cuisseaux* et *cuissots*,
-tous deux /kɥiso/, se confondent en `kuiso`, comme *sain/sein/cin* en `sĩ`.)*
+`ãbigwité` : le glide arrondi /ɥ/ s'écrit `w`, comme dans *nuit* `nwit` ou *huit* `wit` (§5.4).
+La phrase fournit au passage un homophone supplémentaire : *cuisseaux* et *cuissots*,
+tous deux /kɥiso/, se confondent en `kwiso`, comme *sain/sein/cin* en `sẽ`.)*
 
 ### 7.4. Effet sur la longueur des mots
 
@@ -449,18 +420,14 @@ qu'indicative : elle doit être refaite sur un corpus étiqueté (cf. §9).
 
 ### 8.1. Régularité et bijection
 
-Le cœur du système est **régulier** : notation nasale par tilde, suppression des
-lettres muettes, digrammes remplacés par des symboles univoques. La bijection est
-atteinte **par défaut**, avec quatre exceptions déclarées (§3.3). C'est un résultat
-honnête : très peu de systèmes phonémiques réels sont parfaitement biunivoques, et
-l'important est que les exceptions soient **énumérées** plutôt que niées.
+Le cœur du système est **régulier** : tilde compositionnel pour les nasales, suppression des lettres muettes, digrammes remplacés par des symboles univoques, glides réduits à `y` et `w`. Sur l'inventaire fusionné qu'il se donne, la bijection est **atteinte** (§3.3). C'est un résultat net : le système ne cache pas ses neutralisations, il les **énumère**.
 
 ### 8.2. Information morphologique et homophonie
 
 Un système strictement phonémique perd l'information **morphologique** : radicaux et
 familles de mots se disloquent, et de nombreux **homophones graphiques** apparaissent.
 
-- *sain, sein, cin, seing, ceint* (/sɛ̃/) → tous `sĩ` : un homophone à cinq termes.
+- *sain, sein, cin, seing, ceint* (/sɛ̃/) → tous `sẽ` : un homophone à cinq termes.
 - *maître* et *mètre* (/mɛtʁ/) → tous `mètr`.
 - Pluriels inaudibles : *ami* / *amis* → `ami` ; *chat* / *chats* → `ha`.
 - Désinences verbales : *aime* / *aiment* → `èm`.
@@ -476,7 +443,7 @@ Une notation unique ne peut convenir à toute la francophonie : la distinction /
 (préservée au Québec, en Belgique, en Suisse), l'ouverture de /e/ en finale, le
 maintien du schwa varient selon
 les aires. D'où l'importance de fixer une **variété de référence** (§4.1) et d'admettre
-des **variantes locales** — la note prévoit d'ailleurs explicitement `ũ` pour la
+des **variantes locales** — la note prévoit d'ailleurs explicitement `œ̃` pour la
 distinction québécoise *brun* / *brin*.
 
 ### 8.4. Apprenabilité et coût de transition
@@ -504,16 +471,14 @@ et d'une tout autre portée que les rectifications de 1990.
 
 ## 9. Limites et travail futur
 
-1. **Arbitrer les quatre exceptions** (§3.3) : nasale /œ̃/ (`ĩ`/`ũ` ou `œ̃`), lecture de
-   `u`, convention du tilde (§5.2), fusion `ny` (/ɲ/~/nj/, §5.5).
-2. **Traiter le hiatus** où un `u` plein rencontre une voyelle (*tu as*), non couvert.
-3. **Figer l'inventaire** : table phonème→graphème fermée, sur une variété de référence
+1. **Assumer les neutralisations déclarées** (§3.3) : /ɛ̃/~/œ̃/ (`ẽ`, variante `œ̃`), /w/~/ɥ/ (`w`), /ɲ/~/nj/ (`ny`).
+2. **Figer l'inventaire** : table phonème→graphème fermée, sur une variété de référence
    explicite.
-4. **Écrire un transcripteur de référence** (règles du §6.1), condition d'une évaluation
+3. **Écrire un transcripteur de référence** (règles du §6.1), condition d'une évaluation
    reproductible.
-5. **Constituer un corpus de test** (dictée de Mérimée, *Lexique 3*), et mesurer la part
+4. **Constituer un corpus de test** (dictée de Mérimée, *Lexique 3*), et mesurer la part
    de mots dont la transcription est **déterminée sans ambiguïté**.
-6. **Évaluer quantitativement** : longueur moyenne des mots, homophonie, lisibilité,
+5. **Évaluer quantitativement** : longueur moyenne des mots, homophonie, lisibilité,
    coût d'apprentissage, par comparaison avec l'orthographe usuelle et les systèmes
    existants.
 
@@ -524,7 +489,7 @@ et d'une tout autre portée que les rectifications de 1990.
 Ékritur est une proposition **claire et largement cohérente** de graphie phonémique du
 français. En formalisant ses principes et en comblant ses blancs — règle é/è, traitement
 des nasales, des glides, de /ɲ/ — on obtient une spécification **testable**, dont les
-quatre exceptions sont explicites et les points ouverts identifiés. Son intérêt dépasse
+neutralisations sont explicites et les points ouverts identifiés. Son intérêt dépasse
 la seule simplification graphique : il pose la question, ancienne et toujours vive, du
 **lien entre l'écrit et le son**, et de ce qu'on gagne — ou perd — à vouloir qu'ils se
 correspondent exactement.
