@@ -3,7 +3,7 @@ title: "Ékritur : une graphie phonémique du français"
 subtitle: "Principes, inventaire et évaluation"
 description: "Ékritur, une proposition de graphie phonémique du français : principes, inventaire phonème–graphème, règle é/è et évaluation. Préprint."
 date: 2026-12-03
-draft: true
+draft: false
 type: papiers
 paper_type: "Préprint"
 paper_version: "version 1"
