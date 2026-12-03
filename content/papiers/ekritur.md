@@ -120,12 +120,11 @@ principe fondateur, dont découlent les autres.
 - **P4 — Pas de liaison écrite.** Les enchaînements (liaisons) ne sont pas notés : le
   lecteur les restitue.
 - **P5 — Apostrophes usuelles seulement.** On ne place une apostrophe que là où le
-  français usuel la place (*l'ami*, *d'akõr*, *s'il te plè*), sans signe supplémentaire.
+  français usuel la place (*l'ami*, *d'akor*, *s'il te plè*), sans signe supplémentaire.
 - **P6 — Distinction é/è minimale.** La différence entre /e/ et /ɛ/ n'est notée que
   lorsqu'elle est pertinente (voir §5.3).
 - **P7 — Emprunts.** Les emprunts entrés dans le français courant sont transcrits
-  (*wikènd*, *imèl*, *parkẽng* — la note écrivait *parkẽg*, corrigé d'après /ŋ/ →
-  `ng`, §5.1) ; les noms propres et les mots vraiment étrangers gardent leur graphie
+  (*wikènd*, *imèl*, *camping* → `kãping`) ; les noms propres et les mots vraiment étrangers gardent leur graphie
   d'origine (*Google*, *mindset*).
 
 ### 3.3. Portée : une bijection sur un inventaire fusionné
@@ -215,14 +214,15 @@ phonologie du français standard y maintient des oppositions, fussent-elles marg
 
 La colonne *Statut* distingue : **(S)** — explicitement dans la note d'origine ;
 **(S·ex)** — attesté par un exemple de la note, mais absent de son tableau ;
+**(S·r)** — règle présente dans la note, mais lettre recalculée (§5.2) ;
 **(P)** — proposé ici pour combler un blanc.
 
 | Phonème | Ékritur | Exemple (Ékritur ← usuel) | Statut |
 | --- | --- | --- | --- |
 | /ɑ̃/ | `ã` | `kõtã` ← content | S |
 | /ɔ̃/ | `õ` | `mõ` ← mon | S |
-| /ɛ̃/ | `ẽ` | `pẽ` ← pain | S |
-| /œ̃/ | `ẽ` / `œ̃` | `ẽ om` ← un homme | S |
+| /ɛ̃/ | `ẽ` | `pẽ` ← pain | S·r |
+| /œ̃/ | `ẽ` / `œ̃` | `ẽ om` ← un homme | S·r |
 | /u/ | `ù` | `partù` ← partout | S |
 | /ʃ/ | `h` | `hoz` ← chose | S |
 | /j/ | `y` | `fiy` ← fille | S |
@@ -235,12 +235,12 @@ La colonne *Statut* distingue : **(S)** — explicitement dans la note d'origine
 | /g/ | `g` | `gèr` ← guerre | S |
 | /ʒ/ | `j` | `mãjé` ← manger | S |
 | /z/ | `z` | `hoz` ← chose | S·ex |
-| /w, ɥ/ | `w` | `wi` ← oui ; `nwit` ← nuit | S·ex |
+| /w, ɥ/ | `w` | `wi` ← oui ; `nwi` ← nuit | S·ex (/w/) · P (/ɥ/) |
 | /y/ | `u` | `tu` ← tu | S·ex |
 | /a, i, o/ | `a, i, o` | `sa`, `vi`, `om` | S·ex |
 | /ə/ | `e` | `je` ← je | S·ex |
 | /p, b, t, d, f, v, m, n, l, ʁ/ | inchangés | `partù`, `arivé` | S·ex |
-| /ŋ/ | `ng` | `parkẽng` ← parking | P |
+| /ŋ/ | `ng` | `kãping` ← camping | P |
 
 ### 5.2. La notation de la nasalité : un tilde compositionnel
 
@@ -293,11 +293,13 @@ sacrifierait la phonémicité de l'écrit (P1).
 Le système a deux lettres de glide :
 
 - `y` = /j/ (*fille* → `fiy`) ;
-- `w` = les deux glides arrondis, /w/ et /ɥ/ (*oui* → `wi`, *nuit* → `nwit`, *lui* → `lwi`, *huit* → `wit`, *muet* → `mwè`, *muette* → `mwèt`).
+- `w` = les deux glides arrondis, /w/ et /ɥ/ (*oui* → `wi`, *nuit* → `nwi`, *lui* → `lwi`, *huit* → `wit`, *muet* → `mwè`, *muette* → `mwèt`).
 
-Confier /ɥ/ à `w` plutôt qu'à `u` a un double avantage : `u` reste **pur** /y/ (*tu* → `tu`, *tout* → `tù`), sans lecture contextuelle ; et le système se range en deux glides nets, `y` (palatal) et `w` (arrondi). Le prix est la fusion /w/ ~ /ɥ/ : *fuir* et *fouir*, *huit* et *ouit* deviennent homographes (voir §3.3).
+Confier /ɥ/ à `w` plutôt qu'à `u` a un double avantage : `u` reste **pur** /y/ (*tu* → `tu`, *tout* → `tù`), sans lecture contextuelle ; et le système se range en deux glides nets, `y` (palatal) et `w` (arrondi). Le prix est la fusion /w/ ~ /ɥ/ : *fuir* et *fouir* deviennent homographes (voir §3.3).
 
 *Ambiguïté* s'écrit donc `ãbigwité` : la prononciation standard est /ɑ̃.bi.gɥi.te/, avec le glide arrondi, noté `w`.
+
+**Numéraux à consonne finale variable.** *six*, *dix*, *huit* ont une consonne finale tantôt muette, tantôt prononcée (*huit* [ɥit], mais *huit mots* [ɥi] ; *dix-huit* [dizɥit]). On les écrit sous leur **forme de citation** (`sis`, `dis`, `wit`), le lecteur restituant ou non la consonne selon le contexte, comme pour les liaisons (P4).
 
 ### 5.5. Le cas /ɲ/ et /nj/
 
@@ -311,7 +313,7 @@ Cette fusion n'est pas un défaut : le contraste /ɲ/ ~ /nj/ est **marginal en f
 (*oignon* /ɔɲɔ̃/ ~ *union* /ynjɔ̃/) ne sont même pas minimaux. La fusion s'accorde avec
 l'esprit des autres neutralisations du système (o/ɔ, a/ɑ), avec cette différence
 qu'elle fusionne un phonème avec une séquence de deux phonèmes — c'est la quatrième
-exception déclarée (§3.3). Et
+neutralisation déclarée (§3.3). Et
 les mots ne se confondent pas : ce qui les distingue, c'est la voyelle qui suit (`pany`
 vs `panyé`). La fusion est donc inoffensive en pratique, à condition d'être énoncée :
 **/ɲ/ et /nj/ s'écrivent tous deux `ny`**.
@@ -324,7 +326,7 @@ vs `panyé`). La fusion est donc inoffensive en pratique, à condition d'être �
    `ou`→`ù` ; `qu`, `c` (dur)→`k` ; `g`/`gu` (dur)→`g` ; `ph`→`f` ; `ai`, `ei`→`è`
    ou `é` selon la règle §5.3 (*mais* → `mè`, *j'ai* → `jé`) ; `au`, `eau`→`o` ;
    `oi`→`wa` ; `oin`→`wẽ` ; `ui`→`wi` (*huit* → `wit`, *cuisseau* → `kwiso`) ;
-   `eu`, `œu`→`œ` (sauf valeur /y/ : *il eut* → `il ù`) ; `un`, `um`→`ẽ` (ou `œ̃`).
+   `eu`, `œu`→`œ` (mais le passé simple *il eut* = /y/ → `il u`) ; `un`, `um`→`ẽ` (ou `œ̃`).
    Ces correspondances sont des repères : la transcription suit la prononciation
    (§6.1), et plusieurs de ces graphies valent pour deux sons selon le mot.
 2. **Consonnes finales muettes supprimées** : *partout*→`partù`, *arrivés*→`arivé`.
@@ -364,8 +366,8 @@ de *Lexique 3*). C'est la principale dépendance d'une implémentation.
 | Je vais à la campagne avec ma fille. | `Je vè a la kãpany avèk ma fiy.` |
 
 Les corrections portent sur *c'est* (`sè`, non `sé`) et *vais* (`vè`, non `vé`),
-conformément à la règle é/è du §5.3, et sur *suis* → `swi`, par la règle des glides
-(§5.4).
+conformément à la règle é/è du §5.3, sur *suis* → `swi` (règle des glides, §5.4), et
+sur *besoin* → `bezwẽ` (tilde compositionnel, §5.2 ; la note écrivait `bezwĩ`).
 
 ### 7.2. Un passage continu
 
@@ -391,7 +393,7 @@ l'a transcrite intégralement. On en donne ici la première phrase :
 
 *(Transcription illustrative, revue et corrigée. `Sainte-Adresse` et `Havre` restent
 en graphie d'origine : toponymes, P7. *Ambiguïté*, prononcé /ɑ̃.bi.gɥi.te/, s'écrit
-`ãbigwité` : le glide arrondi /ɥ/ s'écrit `w`, comme dans *nuit* `nwit` ou *huit* `wit` (§5.4).
+`ãbigwité` : le glide arrondi /ɥ/ s'écrit `w`, comme dans *nuit* `nwi` ou *huit* `wit` (§5.4).
 La phrase fournit au passage un homophone supplémentaire : *cuisseaux* et *cuissots*,
 tous deux /kɥiso/, se confondent en `kwiso`, comme *sain/sein/cin* en `sẽ`.)*
 
@@ -431,6 +433,7 @@ familles de mots se disloquent, et de nombreux **homophones graphiques** apparai
 - *maître* et *mètre* (/mɛtʁ/) → tous `mètr`.
 - Pluriels inaudibles : *ami* / *amis* → `ami` ; *chat* / *chats* → `ha`.
 - Désinences verbales : *aime* / *aiment* → `èm`.
+- Glides fusionnés : *fuir* / *fouir* (/fɥiʁ/ ~ /fwiʁ/) → tous `fwir`.
 
 C'est le principal reproche fait aux graphies phonétiques. Ékritur ne l'élimine pas :
 il l'**assume** au nom de la régularité. Une variante possible (non retenue ici)
@@ -443,8 +446,10 @@ Une notation unique ne peut convenir à toute la francophonie : la distinction /
 (préservée au Québec, en Belgique, en Suisse), l'ouverture de /e/ en finale, le
 maintien du schwa varient selon
 les aires. D'où l'importance de fixer une **variété de référence** (§4.1) et d'admettre
-des **variantes locales** — la note prévoit d'ailleurs explicitement `œ̃` pour la
-distinction québécoise *brun* / *brin*.
+des **variantes locales** — la note prévoyait explicitement cette variante (`ũ` chez
+elle, transcrit `œ̃` dans le présent système) pour la distinction québécoise
+*brun* / *brin*. À l'inverse, la fusion /w/ ~ /ɥ/ retenue ici est attestée en Belgique,
+où *huit* se dit [wit] et *lui* [lwi].
 
 ### 8.4. Apprenabilité et coût de transition
 
@@ -471,7 +476,7 @@ et d'une tout autre portée que les rectifications de 1990.
 
 ## 9. Limites et travail futur
 
-1. **Assumer les neutralisations déclarées** (§3.3) : /ɛ̃/~/œ̃/ (`ẽ`, variante `œ̃`), /w/~/ɥ/ (`w`), /ɲ/~/nj/ (`ny`).
+1. **Assumer les neutralisations déclarées** (§3.3) : fusions vocaliques a/ɑ, o/ɔ, ø/œ (`a`, `o`, `œ`) ; /ɛ̃/~/œ̃/ (`ẽ`, variante `œ̃`) ; /w/~/ɥ/ (`w`) ; /ɲ/~/nj/ (`ny`).
 2. **Figer l'inventaire** : table phonème→graphème fermée, sur une variété de référence
    explicite.
 3. **Écrire un transcripteur de référence** (règles du §6.1), condition d'une évaluation
