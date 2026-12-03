@@ -10,7 +10,7 @@ paper_version: "version 1"
 authors: ["Kévin", "Antoine"]
 keywords: ["orthographe du français", "graphie phonémique", "réforme orthographique", "Alfonic", "biunivocité"]
 tags: ["langue", "écriture"]
-abstract: "Ékritur est une proposition de graphie phonémique du français : une correspondance quasi biunivoque entre phonèmes et graphèmes, l'absence de lettres muettes, des digrammes remplacés par des symboles univoques (h, ny, y, k, ù) et la nasalité notée par un tilde (ã, õ, ĩ). Ce préprint formalise les principes de la note d'origine, dresse l'inventaire complet des correspondances, fixe les règles restées implicites — notamment la distinction é/è — et évalue le système sur trois plans : régularité, homophonie, coût d'apprentissage. Il le situe dans la lignée des graphies phonologiques du français, dont l'Alfonic d'André Martinet est l'antécédent le plus proche, et discute honnêtement ses limites."
+abstract: "Ékritur est une proposition de graphie phonémique du français : une correspondance biunivoque entre phonèmes et graphèmes (sur un inventaire de phonèmes fusionnés), l'absence de lettres muettes, des digrammes remplacés par des symboles univoques (h, ny, y, k, ù, w) et la nasalité notée par un tilde compositionnel (ã, õ, ẽ, œ̃). Ce préprint formalise les principes de la note d'origine, dresse l'inventaire complet des correspondances, fixe les règles restées implicites — notamment la distinction é/è — et évalue le système sur trois plans : régularité, homophonie, coût d'apprentissage. Il le situe dans la lignée des graphies phonologiques du français, dont l'Alfonic d'André Martinet est l'antécédent le plus proche, et discute honnêtement ses limites."
 ---
 ## 1. Introduction
 
