@@ -1,7 +1,6 @@
 ---
 title: "La pièce la plus forte des échecs était la plus faible"
 date: 2026-12-04
-draft: true
 tags: ["histoire", "culture"]
 summary: "La dame est aujourd'hui la pièce la plus puissante de l'échiquier. Pendant des siècles, ce n'était qu'un conseiller qui bougeait d'une seule case en diagonale. Son changement de statut, à la fin du XVe siècle, s'est joué dans l'Espagne d'Isabelle la Catholique."
 ---
