@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 820" width="1200" height="820" role="img" aria-labelledby="ttl desc">
   <title id="ttl">Un roman entier sans la lettre e</title>
-  <desc id="desc">Trois parties. En haut, l'alphabet français sur une ligne, avec un vide à la place du e, la cinquième lettre. Au milieu, deux panneaux qui s'opposent : La Disparition, 1969, aucun e dans trois cents pages, et Les Revenentes, 1972, une seule voyelle, le e. En bas, la contrainte à la traduction : chaque langue retire sa lettre la plus fréquente, le e en français et en anglais, le a en espagnol, le о en russe, le son i en japonais.</desc>
+  <desc id="desc">Trois parties. En haut, l'alphabet français sur une ligne, avec un vide à la place du e, la cinquième lettre. Au milieu, deux panneaux qui s'opposent : La Disparition, 1969, aucun e dans trois cents pages, et Les Revenentes, 1972, une seule voyelle, le e. En bas, la contrainte à la traduction. La lettre change, la règle reste : le e en français et en anglais, le a en espagnol, le о en russe, le son i en japonais.</desc>
 
   <rect width="1200" height="820" fill="#faf7f0"/>
 
@@ -63,6 +63,6 @@
 
   <line x1="60" y1="734" x2="1140" y2="734" stroke="#ddd6c8" stroke-width="2"/>
 
-  <text x="600" y="768" text-anchor="middle" font-family="'DejaVu Sans', sans-serif" font-size="14" fill="#5c767c">TRADUIRE LA CONTRAINTE : CHAQUE LANGUE RETIRE SA LETTRE LA PLUS FRÉQUENTE</text>
+  <text x="600" y="768" text-anchor="middle" font-family="'DejaVu Sans', sans-serif" font-size="14" fill="#5c767c">TRADUIRE LA CONTRAINTE : LA LETTRE CHANGE, LA RÈGLE RESTE</text>
   <text x="600" y="800" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="19" fill="#26221c">français : e · anglais : e · espagnol : a · russe : о · japonais : le son i</text>
 </svg>
