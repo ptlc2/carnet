@@ -62,5 +62,5 @@
   <!-- larvae return east -->
   <path d="M1035,360 C1000,384 950,390 885,342" fill="none" stroke="#9c4a1e" stroke-width="6" marker-end="url(#arrowb)"/>
   <text x="955" y="416" font-size="17" fill="#8a3f18" text-anchor="middle">larves</text>
-  <text x="955" y="438" font-size="17" fill="#8a3f18" text-anchor="middle">trois cents jours vers l'est</text>
+  <text x="955" y="438" font-size="17" fill="#8a3f18" text-anchor="middle">un an ou deux vers l'est</text>
 </svg>
