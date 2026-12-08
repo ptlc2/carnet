@@ -1,7 +1,6 @@
 ---
 title: "Pourquoi le marathon fait 42,195 kilomètres"
 date: 2026-12-08
-draft: true
 tags: ["histoire", "sport"]
 summary: "Quarante-deux kilomètres et cent quatre-vingt-quinze mètres : personne n'a vraiment choisi ce nombre. Il vient d'une seule course, à Londres en 1908, et d'un tour de piste amputé pour que le public voie mieux l'arrivée."
 ---
