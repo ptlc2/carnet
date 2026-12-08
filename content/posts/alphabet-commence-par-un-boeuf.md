@@ -1,6 +1,6 @@
 ---
 title: "Pourquoi l'alphabet commence par un bœuf"
-date: 2026-12-25
+date: 2027-01-12
 draft: true
 tags: ["langue", "histoire", "écriture"]
 summary: "Nous récitons A, B, C dans le même ordre depuis l'école, sans jamais demander d'où il vient. Cette suite n'a rien de naturel : elle a environ trois mille quatre cents ans, et son premier signe est une tête de bœuf."

@@ -1,6 +1,6 @@
 ---
 title: "Un roman entier sans la lettre e"
-date: 2026-12-22
+date: 2027-01-05
 draft: true
 tags: ["langue", "littérature", "histoire"]
 summary: "En français, la lettre la plus fréquente est le e. En 1969, Georges Perec a publié un roman de trois cents pages sans l'employer une seule fois. Derrière la prouesse, il y a une méthode, et derrière la méthode, une absence plus grave."

@@ -1,6 +1,6 @@
 ---
 title: "Le tréma n'ajoute rien, il sépare"
-date: 2026-12-11
+date: 2026-12-15
 draft: true
 tags: ["langue", "écriture"]
 summary: "Deux points sur une voyelle : en français, ils disent « prononcez les deux », pas « changez le son ». En allemand, le même signe fait exactement l'inverse. Histoire d'un petit diacritique qui empêche deux lettres de se confondre."

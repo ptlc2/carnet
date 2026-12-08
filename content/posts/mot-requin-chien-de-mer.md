@@ -1,6 +1,6 @@
 ---
 title: "Personne ne sait d'où vient le mot « requin »"
-date: 2026-12-18
+date: 2026-12-29
 draft: true
 tags: ["langue", "histoire", "océan"]
 summary: "Pendant des siècles, le français a appelé le requin « chien de mer ». Le mot « requin » n'apparaît qu'au XVIe siècle, et son origine reste discutée. Il traîne même derrière lui une fausse étymologie, plus belle que la vraie."

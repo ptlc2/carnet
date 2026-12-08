@@ -1,6 +1,6 @@
 ---
 title: "Pourquoi février n'a que vingt-huit jours"
-date: 2026-12-15
+date: 2026-12-22
 draft: true
 tags: ["histoire", "temps"]
 summary: "Tous les mois comptent trente ou trente et un jours. Sauf un, qui change même de longueur. Février n'est pas court pour une raison astronomique, mais par un accident du calendrier romain, où l'hiver ne comptait pas et où les nombres pairs portaient malheur."
