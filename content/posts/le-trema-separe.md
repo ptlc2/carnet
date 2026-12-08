@@ -10,9 +10,9 @@ Prenez « mais ». Posez deux points sur le i, et vous obtenez « maïs ». Le m
 
 ## Un signe qui empêche de fusionner
 
-En français, le tréma se pose sur les voyelles qui, sans lui, formeraient un [digramme](https://fr.wikipedia.org/wiki/Tr%C3%A9ma_en_fran%C3%A7ais), c'est-à-dire une paire de lettres notant un seul son. La règle est stable : les deux points vont sur la seconde voyelle du couple. Dans « mais », le « ai » vaut le son unique [ɛ] ; dans « maïs », le « aï » en vaut deux, un [a] puis un [i]. Le tréma dit simplement : ne les collez pas. On le retrouve dans « [naïf](https://fr.wikipedia.org/wiki/Na%C3%AFf) », « haïr », « ouïe », « aïeul », « [Noël](https://fr.wikipedia.org/wiki/No%C3%ABl) », « [Israël](https://fr.wikipedia.org/wiki/Isra%C3%ABl) ».
+En français, le tréma se pose sur les voyelles qui, sans lui, formeraient un [digramme](https://fr.wikipedia.org/wiki/Tr%C3%A9ma_en_fran%C3%A7ais), c'est-à-dire une paire de lettres notant un seul son. La règle est stable : les deux points vont sur la seconde voyelle du couple. Dans « mais », le « ai » vaut le son unique [ɛ] ; dans « maïs », le « aï » en vaut deux, un [a] puis un [i]. Le tréma dit simplement : ne les collez pas. On le retrouve dans « [naïf](https://fr.wiktionary.org/wiki/na%C3%AFf) », « haïr », « ouïe », « aïeul », « [Noël](https://fr.wikipedia.org/wiki/No%C3%ABl) », « [Israël](https://fr.wikipedia.org/wiki/Isra%C3%ABl) ».
 
-Le signe sert aussi après un g ou un q, là où un « u » se tait d'ordinaire. Dans « guerre », le « gu » note le son [ɡ] et le u ne s'entend pas ; dans « aiguë », les points sur le e préviennent qu'ici, exceptionnellement, le u se prononce. « Ambiguë », « contiguë » suivent la même règle.
+Le signe sert aussi après un g, là où un « u » se tait d'ordinaire. Dans « guerre », le « gu » note le son [ɡ] et le u ne s'entend pas ; dans « aiguë », les points sur le e préviennent qu'ici, exceptionnellement, le u se prononce. « Ambiguë », « contiguë » suivent la même règle.
 
 Et parfois, le tréma fait le contraire de ce qu'on attend : il signale une voyelle muette. « de [Staël](https://fr.wikipedia.org/wiki/Germaine_de_Sta%C3%ABl) » se dit [stal], « [Saint-Saëns](https://fr.wikipedia.org/wiki/Camille_Saint-Sa%C3%ABns) » se dit [sɛ̃sɑ̃s]. Les deux points y sont la trace d'un ancien e qui s'est tu. Un fossile dans l'orthographe, gardé par des familles qui n'ont jamais voulu l'effacer.
 
@@ -20,7 +20,7 @@ Et parfois, le tréma fait le contraire de ce qu'on attend : il signale une voye
 
 En allemand, le même dessin fait tout autre chose. L'[umlaut](https://fr.wikipedia.org/wiki/Umlaut) ne sépare pas : il transforme. Le « ü » de « über » n'est pas un « u » suivi d'un « e », c'est une voyelle nouvelle, tirée vers l'avant de la bouche. Le « ä » de « Mädchen » n'est pas un « a » et un « e » ; c'est un autre son. Les deux points, ici, ne disent pas « prononcez les deux », ils disent « ce n'est plus la même voyelle ».
 
-La différence éclate dans les emprunts. « [maelström](https://fr.wikipedia.org/wiki/Maelstr%C3%B6m) » et « [Ångström](https://fr.wikipedia.org/wiki/Angstr%C3%B6m) » sont entrés en français avec leur signe germanique, et personne ne songe à séparer les voyelles : on prononce un son, pas deux. Le français a emprunté le dessin sans adopter son mode d'emploi.
+La différence éclate dans les emprunts. « [maelström](https://fr.wikipedia.org/wiki/Maelstrom) » et « [Ångström](https://fr.wikipedia.org/wiki/Angstr%C3%B6m) » sont entrés en français avec leur signe germanique, et personne ne songe à séparer les voyelles : on prononce un son, pas deux. Le français a emprunté le dessin sans adopter son mode d'emploi.
 
 Chaque langue a d'ailleurs son secours quand le signe manque. En allemand, faute d'umlaut, on écrit « ae », « oe », « ue », et « Müsli » devient « Muesli ». En français, rien de tel : le tréma ne se remplace pas, il se perd. C'est peut-être pourquoi on hésite tant à l'écrire, et pourquoi tant de gens tapent « mais » en pensant à « maïs ».
 
@@ -30,7 +30,7 @@ Reste une bizarrerie. Le tréma peut se poser sur un e, un i, un u, un y. Sur le
 
 ## La réforme qui déplace les points
 
-En 1990, les [rectifications orthographiques](https://fr.wikipedia.org/wiki/Rectifications_orthographiques_du_fran%C3%A7ais_en_1990) ont déplacé le tréma. « Aiguë » devient « aigüe », « ambiguë » devient « ambigüe », et l'on peut désormais écrire « gageüre », « argüer », « crapaüter ». La raison est simple : poser les points sur la lettre qui se prononce, non sur celle qui se tait. Le tréma change de logique en douce. Il ne dit plus « la voyelle d'avant est séparée », il dit « la lettre sous les points s'entend ». Peu de gens ont suivi, et les deux graphies cohabitent sans se fâcher.
+En 1990, les [rectifications orthographiques](https://fr.wikipedia.org/wiki/Rectifications_orthographiques_du_fran%C3%A7ais_en_1990) ont déplacé le tréma. « Aiguë » devient « aigüe », « ambiguë » devient « ambigüe », et l'on peut désormais écrire « gageüre », « argüer », « cigüe ». La raison est simple : poser les points sur la lettre qui se prononce, non sur celle qui se tait. Le tréma change de logique en douce. Il ne dit plus « la voyelle d'avant est séparée », il dit « la lettre sous les points s'entend ». Peu de gens ont suivi, et les deux graphies cohabitent sans se fâcher.
 
 Un signe de rien, deux points, et derrière lui toute une idée de l'écriture. En français, les lettres peuvent se taire, et le tréma est là pour dire quand l'une d'elles parle. En allemand, une lettre peut changer de nature, et l'umlaut le signale. Deux façons de croire que l'alphabet dit le son : l'une qui sépare, l'autre qui métamorphose. Le même dessin, deux philosophies. Il suffit de deux points pour que deux langues ne voient pas la même chose.
 

@@ -9,7 +9,7 @@
 
   <circle cx="586" cy="140" r="8" fill="#26221c"/>
   <circle cx="614" cy="140" r="8" fill="#26221c"/>
-  <text x="660" y="147" font-family="'DejaVu Sans', sans-serif" font-size="16" fill="#6f675c">trêma, du grec : « trou », « points sur un dé »</text>
+  <text x="660" y="147" font-family="'DejaVu Sans', sans-serif" font-size="16" fill="#6f675c">tréma, du grec : « trou », « points sur un dé »</text>
 
   <line x1="60" y1="176" x2="1140" y2="176" stroke="#ddd6c8" stroke-width="2"/>
 
@@ -48,8 +48,7 @@
   <g font-family="Georgia, 'Times New Roman', serif" font-size="30" fill="#26221c" text-anchor="middle">
     <text x="740" y="372">u → ü</text>
     <text x="1000" y="372">a → ä</text>
-    <text x="740" y="440">o → ö</text>
-    <text x="1000" y="440">e → ë</text>
+    <text x="870" y="440">o → ö</text>
   </g>
   <g font-family="'DejaVu Sans', sans-serif" font-size="16" fill="#6f675c">
     <text x="870" y="504" text-anchor="middle">ü, ä, ö : des voyelles nouvelles, pas des paires</text>
