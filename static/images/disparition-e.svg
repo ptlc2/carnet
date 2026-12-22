@@ -42,7 +42,7 @@
   <rect x="222" y="258" width="42" height="40" fill="none" stroke="#9c4a1e" stroke-width="2" stroke-dasharray="5 4"/>
   <text x="243" y="330" text-anchor="middle" font-family="'DejaVu Sans', sans-serif" font-size="13" fill="#9c4a1e">5e lettre</text>
 
-  <text x="600" y="384" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="20" font-style="italic" fill="#6f675c">« un rond pas tout à fait clos, fini par un trait plutôt droit »</text>
+  <text x="600" y="384" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="20" font-style="italic" fill="#6f675c">« un rond pas tout à fait clos, finissant par un trait plutôt droit »</text>
   <text x="600" y="416" text-anchor="middle" font-family="'DejaVu Sans', sans-serif" font-size="16" fill="#6f675c">le e, la lettre la plus fréquente du français, absent de tout le roman</text>
 
   <line x1="60" y1="456" x2="1140" y2="456" stroke="#ddd6c8" stroke-width="2"/>
@@ -51,7 +51,7 @@
   <circle cx="330" cy="575" r="58" fill="none" stroke="#9c4a1e" stroke-width="2" stroke-dasharray="6 5"/>
   <line x1="290" y1="615" x2="370" y2="535" stroke="#9c4a1e" stroke-width="2"/>
   <text x="330" y="670" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="24" fill="#26221c">aucun e</text>
-  <text x="330" y="700" text-anchor="middle" font-family="'DejaVu Sans', sans-serif" font-size="15" fill="#6f675c">300 pages, 78 000 mots</text>
+  <text x="330" y="700" text-anchor="middle" font-family="'DejaVu Sans', sans-serif" font-size="15" fill="#6f675c">300 pages, 60 000 mots</text>
 
   <line x1="600" y1="486" x2="600" y2="700" stroke="#ddd6c8" stroke-width="2"/>
 
